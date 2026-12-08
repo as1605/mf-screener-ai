@@ -1,68 +1,68 @@
 mfId,name,total_rank,final_score,avg_data_days,avg_cagr_3y,score_Claude,score_GPT,score_Gemini,score_Grok
-M_WOCD,WOC Mid Cap Fund,1,0.925,1546.0,19.03,72.29,74.03,110.99,72.76
-M_INMI,Invesco India Midcap Fund,2,0.843,2641.0,23.32,82.23,75.65,50.41,77.87
-M_EDME,Edelweiss Mid Cap Fund,3,0.764,2641.0,17.73,68.88,73.31,32.05,81.29
-M_LTIU,HSBC Midcap Fund,4,0.753,2641.0,20.33,65.62,65.92,75.01,63.63
-M_MANC,Mahindra Manulife Mid Cap Fund,5,0.746,2177.0,14.56,55.84,61.42,80.88,70.51
-M_HDCMS,HDFC Mid Cap Fund,6,0.745,2641.0,14.73,72.95,76.73,31.83,70.05
-M_ICPID,ICICI Pru Mid Cap Fund,7,0.709,2641.0,17.26,59.05,61.57,67.36,66.29
-M_CAMR,Canara Rob Mid Cap Fund,8,0.694,1462.0,15.75,55.8,54.91,94.04,56.3
-M_NIGW,Nippon India Growth Mid Cap Fund,9,0.68,2641.0,15.16,66.2,74.67,32.81,60.37
-M_IDCCL,Bandhan Mid Cap Fund,10,0.675,1567.0,15.93,48.73,51.59,100.88,56.28
-M_SUNIU,Sundaram Mid Cap Fund,11,0.665,2641.0,15.05,61.11,67.97,52.28,55.92
-M_JMDL,JM Mid Cap Fund,12,0.66,1470.0,17.04,60.34,44.86,82.17,61.43
-M_UNIA,Union Midcap Fund,13,0.647,1981.0,15.14,43.63,55.07,71.21,66.94
-M_KORY,Kotak Mid Cap Fund,14,0.636,2641.0,14.94,58.07,63.01,25.0,71.98
-M_ITMA,ITI Mid Cap Fund,15,0.629,1895.0,15.86,50.05,55.58,62.26,62.08
-M_BNMP,Baroda BNP Paribas Mid Cap Fund,16,0.612,2641.0,14.67,50.66,64.7,36.13,63.27
-M_MOLS,Motilal Oswal Midcap Fund,17,0.6,2536.0,16.77,61.66,59.6,46.77,50.65
-M_TAMW,Tata Mid Cap Fund,18,0.573,2641.0,13.14,37.3,55.06,45.48,68.14
-M_MIAI,Mirae Asset Midcap Fund,19,0.548,2040.0,14.14,38.38,48.61,37.55,72.21
-M_AXMI,Axis Midcap Fund,20,0.531,2641.0,16.15,40.72,63.07,25.97,58.08
-M_FRRN,Franklin India Mid Cap Fund,21,0.411,2641.0,12.63,34.09,49.94,31.74,42.64
-M_DSPMU,DSP Midcap Fund,22,0.382,2641.0,11.34,21.01,42.51,34.75,51.41
-M_ADTMI,Aditya Birla SL Midcap Fund,23,0.365,2641.0,13.51,26.65,39.59,42.58,41.15
-M_UTIMP,UTI Mid Cap Fund,24,0.358,2641.0,10.74,15.67,37.09,34.33,55.25
-M_PGDO,PGIM India Midcap Fund,25,0.341,2557.0,11.18,23.59,49.59,20.1,40.36
-M_SBIAU,SBI Midcap Fund,26,0.34,2641.0,8.93,28.0,47.61,8.32,45.6
-M_HEIP,Helios Mid Cap Fund,27,0.332,624.0,N/A (insufficient history),59.45,17.04,10.1,49.49
-M_IDIC,LIC MF Midcap Fund,28,0.308,2270.0,13.55,28.86,41.93,37.74,25.48
-M_QUTD,Quant Mid Cap Fund,29,0.307,2639.0,7.39,30.39,37.08,38.39,28.67
-M_TACV,Taurus Mid Cap Fund,30,0.239,2641.0,9.16,10.61,31.84,34.52,34.16
-M_BANOU,Bank of India Mid Cap Fund,31,0.229,462.0,N/A (insufficient history),43.78,14.82,2.36,42.18
-M_MISM,Mirae Asset Large & Midcap Fund,32,0.181,5082.0,11.75,N/A (not ranked),N/A (not ranked),N/A (not ranked),63.9
-M_MOTG,Motilal Oswal Large & Midcap Fund,33,0.166,2604.0,18.74,N/A (not ranked),N/A (not ranked),N/A (not ranked),59.97
-M_TRFS,TRUSTMF Mid Cap Fund,34,0.162,253.0,N/A (insufficient history),53.28,N/A (not ranked),N/A (not ranked),N/A (not ranked)
-M_AXGG,Axis Large & Mid Cap Fund,35,0.148,2961.0,15.14,N/A (not ranked),N/A (not ranked),N/A (not ranked),55.55
-M_SACF,Samco Mid Cap Fund,36,0.148,294.0,N/A (insufficient history),17.68,N/A (not ranked),N/A (not ranked),41.86
-M_HSLA,HSBC Large & Mid Cap Fund,37,0.147,2807.0,17.7,N/A (not ranked),N/A (not ranked),N/A (not ranked),55.22
-M_WOLR,WOC Large & Mid Cap Fund,38,0.145,1078.0,15.44,N/A (not ranked),N/A (not ranked),N/A (not ranked),54.78
-M_CAOP,Canara Rob Large and Mid Cap Fund,39,0.14,5082.0,12.89,N/A (not ranked),N/A (not ranked),N/A (not ranked),53.44
-M_ITAM,ITI Large & Mid Cap Fund,40,0.128,812.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),50.47
-M_PGPL,PGIM India Large and Mid Cap Fund,41,0.127,1022.0,12.45,N/A (not ranked),N/A (not ranked),N/A (not ranked),50.14
-M_BAJAL,Bajaj Finserv Large & Mid Cap Fund,42,0.118,1008.0,11.4,N/A (not ranked),N/A (not ranked),N/A (not ranked),47.89
-M_BARD,Baroda BNP Paribas Large & Mid Cap Fund,43,0.115,2282.0,13.38,N/A (not ranked),N/A (not ranked),N/A (not ranked),47.16
-M_QUNL,Quant Large & Mid Cap Fund,44,0.114,5075.0,11.77,N/A (not ranked),N/A (not ranked),N/A (not ranked),46.81
-M_HEIR,Helios Large & Mid Cap Fund,45,0.109,756.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),45.51
-M_MAHT,Mahindra Manulife Large & Mid Cap Fund,46,0.105,2527.0,12.0,N/A (not ranked),N/A (not ranked),N/A (not ranked),44.62
-M_JMND,JM Large & Mid Cap Fund,47,0.099,490.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),43.08
-M_INCW,Invesco India Large & Mid Cap Fund,48,0.095,5082.0,22.68,N/A (not ranked),N/A (not ranked),N/A (not ranked),41.97
-M_SACI,Samco Large & Mid Cap Fund,49,0.087,518.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),40.02
-M_UNOO,Union Large & Midcap Fund,50,0.08,2555.0,12.62,N/A (not ranked),N/A (not ranked),N/A (not ranked),38.2
-M_EDAA,Edelweiss Large & Mid Cap Fund,51,0.066,5082.0,13.49,N/A (not ranked),N/A (not ranked),N/A (not ranked),34.64
-M_SBRU,SBI Large & Midcap Fund,52,0.066,5082.0,11.87,N/A (not ranked),N/A (not ranked),N/A (not ranked),34.78
-M_KOEO,Kotak Large & Mid Cap Fund,53,0.065,5082.0,13.23,N/A (not ranked),N/A (not ranked),N/A (not ranked),34.33
-M_IDFOC,Bandhan Large & Mid Cap Fund,54,0.06,5082.0,15.99,N/A (not ranked),N/A (not ranked),N/A (not ranked),33.17
-M_SUNLA,Sundaram Large and Mid Cap Fund,55,0.059,5075.0,11.94,N/A (not ranked),N/A (not ranked),N/A (not ranked),32.86
-M_LIFC,LIC MF Large & Midcap Fund,56,0.059,4298.0,11.9,N/A (not ranked),N/A (not ranked),N/A (not ranked),32.84
-M_DSIY,DSP Large & Mid Cap Fund,57,0.058,5082.0,12.63,N/A (not ranked),N/A (not ranked),N/A (not ranked),32.71
-M_ICPIL,ICICI Pru Large & Mid Cap Fund,58,0.048,5082.0,12.14,N/A (not ranked),N/A (not ranked),N/A (not ranked),30.09
-M_ESLI,Navi Large & Midcap Fund,59,0.035,4011.0,10.34,N/A (not ranked),N/A (not ranked),N/A (not ranked),26.85
-M_ADTQV,Aditya Birla SL Large & Mid Cap Fund,60,0.032,5082.0,10.78,N/A (not ranked),N/A (not ranked),N/A (not ranked),26.09
-M_NISG,Nippon India Vision Large & Mid Cap Fund,61,0.019,5082.0,12.71,N/A (not ranked),N/A (not ranked),N/A (not ranked),22.7
-M_UTICY,UTI Large & Mid Cap Fund,62,0.017,5082.0,13.93,N/A (not ranked),N/A (not ranked),N/A (not ranked),22.27
-M_BOLR,Bank of India Large & Mid Cap Fund,63,0.011,5082.0,12.8,N/A (not ranked),N/A (not ranked),N/A (not ranked),20.72
-M_TATAU,Tata Large & Mid Cap Fund,64,0.011,5082.0,6.5,N/A (not ranked),N/A (not ranked),N/A (not ranked),20.79
-M_HDOW,HDFC Large & Mid Cap Fund,65,0.004,5082.0,11.42,N/A (not ranked),N/A (not ranked),N/A (not ranked),18.87
-M_FRED,Franklin India Large & Mid Cap Fund,66,0.0,5082.0,11.17,N/A (not ranked),N/A (not ranked),N/A (not ranked),17.96
-M_THAF,The Wealth Company Mid Cap Fund,67,0.0,120.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_WOCD,WOC Mid Cap Fund,1,0.934,1554.0,18.19,72.46,74.95,112.46,73.59
+M_INMI,Invesco India Midcap Fund,2,0.846,2642.0,22.59,82.58,75.64,50.68,78.17
+M_LTIU,HSBC Midcap Fund,3,0.761,2642.0,19.44,66.77,65.72,76.04,64.33
+M_EDME,Edelweiss Mid Cap Fund,4,0.759,2642.0,16.39,67.4,73.12,31.07,81.37
+M_MANC,Mahindra Manulife Mid Cap Fund,5,0.75,2179.0,13.53,55.78,61.45,82.8,70.69
+M_HDCMS,HDFC Mid Cap Fund,6,0.745,2642.0,13.62,72.55,76.03,31.83,70.64
+M_ICPID,ICICI Pru Mid Cap Fund,7,0.715,2642.0,16.43,59.48,61.98,67.48,67.06
+M_CAMR,Canara Rob Mid Cap Fund,8,0.691,1468.0,14.98,56.3,55.23,92.15,56.37
+M_NIGW,Nippon India Growth Mid Cap Fund,9,0.676,2642.0,13.81,64.31,74.36,32.81,60.45
+M_SUNIU,Sundaram Mid Cap Fund,10,0.668,2642.0,13.86,60.38,68.49,52.92,56.05
+M_IDCCL,Bandhan Mid Cap Fund,11,0.666,1574.0,15.3,49.51,51.08,97.29,56.6
+M_JMDL,JM Mid Cap Fund,12,0.659,1478.0,16.34,60.16,45.12,82.17,61.53
+M_UNIA,Union Midcap Fund,13,0.649,1983.0,14.4,43.19,55.74,71.21,67.14
+M_KORY,Kotak Mid Cap Fund,14,0.631,2642.0,14.02,56.93,62.15,25.0,71.94
+M_ITMA,ITI Mid Cap Fund,15,0.624,1897.0,14.35,50.25,55.11,61.29,61.7
+M_BNMP,Baroda BNP Paribas Mid Cap Fund,16,0.619,2642.0,13.74,51.19,64.74,36.77,63.87
+M_MOLS,Motilal Oswal Midcap Fund,17,0.596,2538.0,15.5,60.54,59.76,45.65,50.97
+M_TAMW,Tata Mid Cap Fund,18,0.578,2642.0,12.31,37.55,55.24,45.81,68.56
+M_MIAI,Mirae Asset Midcap Fund,19,0.56,2042.0,13.22,39.11,49.21,40.81,71.97
+M_AXMI,Axis Midcap Fund,20,0.54,2642.0,15.43,41.07,63.35,26.77,58.7
+M_FRRN,Franklin India Mid Cap Fund,21,0.415,2642.0,11.69,34.2,49.98,32.04,43.33
+M_DSPMU,DSP Midcap Fund,22,0.391,2642.0,10.34,21.12,42.08,38.79,51.51
+M_ADTMI,Aditya Birla SL Midcap Fund,23,0.372,2642.0,12.55,27.41,40.0,42.58,41.75
+M_UTIMP,UTI Mid Cap Fund,24,0.353,2642.0,9.81,15.24,36.81,32.74,55.38
+M_PGDO,PGIM India Midcap Fund,25,0.344,2558.0,10.37,22.83,49.41,21.04,40.79
+M_SBIAU,SBI Midcap Fund,26,0.341,2642.0,7.97,27.32,47.65,8.86,45.34
+M_HEIP,Helios Mid Cap Fund,27,0.335,630.0,N/A (insufficient history),59.96,17.0,10.79,49.5
+M_QUTD,Quant Mid Cap Fund,28,0.309,2641.0,6.83,30.14,36.49,39.35,29.35
+M_IDIC,LIC MF Midcap Fund,29,0.309,2272.0,12.47,28.44,42.19,38.06,25.54
+M_TACV,Taurus Mid Cap Fund,30,0.249,2642.0,8.79,11.9,32.48,34.52,34.93
+M_BANOU,Bank of India Mid Cap Fund,31,0.229,470.0,N/A (insufficient history),44.48,14.82,1.61,42.12
+M_MISM,Mirae Asset Large & Midcap Fund,32,0.182,5089.0,10.99,N/A (not ranked),N/A (not ranked),N/A (not ranked),64.28
+M_MOTG,Motilal Oswal Large & Midcap Fund,33,0.167,2611.0,18.41,N/A (not ranked),N/A (not ranked),N/A (not ranked),60.43
+M_TRFS,TRUSTMF Mid Cap Fund,34,0.162,260.0,N/A (insufficient history),53.36,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_AXGG,Axis Large & Mid Cap Fund,35,0.15,2968.0,14.44,N/A (not ranked),N/A (not ranked),N/A (not ranked),56.12
+M_HSLA,HSBC Large & Mid Cap Fund,36,0.147,2814.0,16.3,N/A (not ranked),N/A (not ranked),N/A (not ranked),55.4
+M_HEIR,Helios Large & Mid Cap Fund,37,0.147,763.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),55.37
+M_SACF,Samco Mid Cap Fund,38,0.146,302.0,N/A (insufficient history),17.19,N/A (not ranked),N/A (not ranked),41.92
+M_WOLR,WOC Large & Mid Cap Fund,39,0.146,1085.0,15.2,N/A (not ranked),N/A (not ranked),N/A (not ranked),54.94
+M_CAOP,Canara Rob Large and Mid Cap Fund,40,0.14,5089.0,11.97,N/A (not ranked),N/A (not ranked),N/A (not ranked),53.48
+M_ITAM,ITI Large & Mid Cap Fund,41,0.127,819.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),50.22
+M_PGPL,PGIM India Large and Mid Cap Fund,42,0.124,1029.0,11.87,N/A (not ranked),N/A (not ranked),N/A (not ranked),49.43
+M_BAJAL,Bajaj Finserv Large & Mid Cap Fund,43,0.117,1015.0,11.33,N/A (not ranked),N/A (not ranked),N/A (not ranked),47.6
+M_QUNL,Quant Large & Mid Cap Fund,44,0.116,5082.0,10.55,N/A (not ranked),N/A (not ranked),N/A (not ranked),47.42
+M_BARD,Baroda BNP Paribas Large & Mid Cap Fund,45,0.111,2289.0,11.78,N/A (not ranked),N/A (not ranked),N/A (not ranked),46.3
+M_MAHT,Mahindra Manulife Large & Mid Cap Fund,46,0.105,2534.0,10.74,N/A (not ranked),N/A (not ranked),N/A (not ranked),44.78
+M_JMND,JM Large & Mid Cap Fund,47,0.098,497.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),43.04
+M_INCW,Invesco India Large & Mid Cap Fund,48,0.097,5089.0,21.5,N/A (not ranked),N/A (not ranked),N/A (not ranked),42.61
+M_SACI,Samco Large & Mid Cap Fund,49,0.082,525.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),38.98
+M_UNOO,Union Large & Midcap Fund,50,0.08,2562.0,11.9,N/A (not ranked),N/A (not ranked),N/A (not ranked),38.35
+M_SBRU,SBI Large & Midcap Fund,51,0.068,5089.0,10.94,N/A (not ranked),N/A (not ranked),N/A (not ranked),35.32
+M_EDAA,Edelweiss Large & Mid Cap Fund,52,0.067,5089.0,12.1,N/A (not ranked),N/A (not ranked),N/A (not ranked),35.02
+M_KOEO,Kotak Large & Mid Cap Fund,53,0.065,5089.0,12.37,N/A (not ranked),N/A (not ranked),N/A (not ranked),34.68
+M_IDFOC,Bandhan Large & Mid Cap Fund,54,0.062,5089.0,14.79,N/A (not ranked),N/A (not ranked),N/A (not ranked),33.69
+M_LIFC,LIC MF Large & Midcap Fund,55,0.059,4305.0,10.76,N/A (not ranked),N/A (not ranked),N/A (not ranked),33.09
+M_SUNLA,Sundaram Large and Mid Cap Fund,56,0.058,5082.0,10.53,N/A (not ranked),N/A (not ranked),N/A (not ranked),32.85
+M_DSIY,DSP Large & Mid Cap Fund,57,0.057,5089.0,11.36,N/A (not ranked),N/A (not ranked),N/A (not ranked),32.6
+M_ICPIL,ICICI Pru Large & Mid Cap Fund,58,0.048,5089.0,11.11,N/A (not ranked),N/A (not ranked),N/A (not ranked),30.37
+M_ESLI,Navi Large & Midcap Fund,59,0.036,4018.0,9.58,N/A (not ranked),N/A (not ranked),N/A (not ranked),27.19
+M_ADTQV,Aditya Birla SL Large & Mid Cap Fund,60,0.033,5089.0,9.71,N/A (not ranked),N/A (not ranked),N/A (not ranked),26.56
+M_NISG,Nippon India Vision Large & Mid Cap Fund,61,0.019,5089.0,11.53,N/A (not ranked),N/A (not ranked),N/A (not ranked),22.95
+M_UTICY,UTI Large & Mid Cap Fund,62,0.018,5089.0,12.81,N/A (not ranked),N/A (not ranked),N/A (not ranked),22.58
+M_BOLR,Bank of India Large & Mid Cap Fund,63,0.012,5089.0,11.54,N/A (not ranked),N/A (not ranked),N/A (not ranked),21.04
+M_TATAU,Tata Large & Mid Cap Fund,64,0.01,5089.0,5.47,N/A (not ranked),N/A (not ranked),N/A (not ranked),20.71
+M_HDOW,HDFC Large & Mid Cap Fund,65,0.004,5089.0,10.39,N/A (not ranked),N/A (not ranked),N/A (not ranked),19.21
+M_FRED,Franklin India Large & Mid Cap Fund,66,0.0,5089.0,9.96,N/A (not ranked),N/A (not ranked),N/A (not ranked),18.13
+M_THAF,The Wealth Company Mid Cap Fund,67,0.0,127.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
