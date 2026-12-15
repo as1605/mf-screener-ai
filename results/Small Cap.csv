@@ -1,35 +1,36 @@
 mfId,name,total_rank,final_score,avg_data_days,avg_cagr_3y,score_Claude,score_GPT,score_Gemini,score_Grok
-M_ITIM,ITI Small Cap Fund,1,0.887,1992.0,16.98,96.52,81.82,73.2,57.15
-M_BOIL,Bank of India Small Cap Fund,2,0.85,2098.0,14.95,54.49,78.79,70.96,81.99
-M_INEP,Invesco India Smallcap Fund,3,0.783,2110.0,18.0,96.82,87.88,16.33,78.67
-M_PGSE,PGIM India Small Cap Fund,4,0.708,1860.0,12.38,52.37,75.74,55.42,63.37
-M_IDFM,Bandhan Small Cap Fund,5,0.64,1990.0,15.69,90.38,54.21,16.23,71.79
-M_EDEC,Edelweiss Small Cap Fund,6,0.628,2086.0,9.78,62.59,33.33,47.87,75.05
-M_MAAI,Mahindra Manulife Small Cap Fund,7,0.628,1457.0,13.61,76.72,58.75,32.92,59.08
-M_TRMU,TRUSTMF Small Cap Fund,8,0.622,764.0,12.74,83.93,39.88,49.67,51.19
-M_MOON,Motilal Oswal Small Cap Fund,9,0.597,1078.0,18.55,84.6,37.85,37.77,56.97
-M_UNSL,Union Small Cap Fund,10,0.554,2511.0,13.61,45.98,72.73,58.32,26.74
-M_UTSSA,UTI Small Cap Fund,11,0.543,1914.0,9.08,52.85,24.24,52.02,62.6
-M_AXMC,Axis Small Cap Fund,12,0.536,2560.0,11.41,61.44,51.28,12.85,70.62
-M_IDIS,LIC MF Small Cap Fund,13,0.43,2235.0,12.7,21.1,63.52,58.02,19.52
-M_JMPT,JM Small Cap Fund,14,0.376,903.0,6.07,39.47,24.17,30.09,49.02
-M_ADICM,Aditya Birla SL Small Cap Fund,15,0.373,2642.0,11.84,33.58,57.58,41.15,15.99
-M_NIMS,Nippon India Small Cap Fund,16,0.36,2642.0,9.29,57.36,30.09,11.32,45.18
-M_QUUS,Quantum Small Cap Fund,17,0.352,1132.0,8.36,61.84,20.94,3.62,54.33
-M_BARDN,Baroda BNP Paribas Small Cap Fund,18,0.34,1135.0,9.22,46.9,32.89,8.5,47.82
-M_DSPSM,DSP Small Cap Fund,19,0.328,2642.0,11.73,34.69,48.4,9.86,40.2
-M_QUNF,Quant Small Cap Fund,20,0.325,2641.0,10.28,62.58,39.17,11.54,24.83
-M_SUNSP,Sundaram Small Cap Fund,21,0.311,2642.0,10.18,22.57,45.45,40.08,17.94
-M_CANM,Canara Rob Small Cap Fund,22,0.295,2084.0,7.24,24.61,12.12,13.02,63.9
-M_MIPA,Mirae Asset Small Cap Fund,23,0.28,673.0,N/A (insufficient history),N/A (not ranked),27.79,31.97,43.83
-M_BAJFP,Bajaj Finserv Small Cap Fund,24,0.274,504.0,N/A (insufficient history),N/A (not ranked),37.46,23.46,42.7
-M_HEOI,Helios Small Cap Fund,25,0.259,377.0,N/A (insufficient history),N/A (not ranked),33.83,22.37,42.71
-M_TASC,Tata Small Cap Fund,26,0.238,2107.0,4.42,5.3,3.03,15.29,67.65
-M_SBILM,SBI Small Cap Fund,27,0.236,2642.0,7.94,16.5,21.07,4.15,55.7
-M_SACP,Samco Small Cap Fund,28,0.21,364.0,N/A (insufficient history),N/A (not ranked),38.67,N/A (not ranked),43.74
-M_LTES,HSBC Small Cap Fund,29,0.178,2518.0,9.74,22.71,36.35,6.43,21.82
-M_KOSM,Kotak Small Cap Fund,30,0.143,2642.0,7.4,15.9,18.17,6.43,31.74
-M_ICCDS,ICICI Pru Small Cap Fund,31,0.137,2642.0,6.57,7.57,15.15,18.57,26.9
-M_FRSM,Franklin India Small Cap Fund,32,0.116,2642.0,6.24,23.15,9.09,12.13,21.08
-M_HDFSU,HDFC Small Cap Fund,33,0.112,2642.0,5.7,9.06,6.02,4.41,39.85
-M_GRSF,Groww Small Cap Fund,34,0.104,308.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),43.54
+M_ITIM,ITI Small Cap Fund,1,0.879,1993.0,16.2,96.47,81.82,72.17,57.03
+M_BOIL,Bank of India Small Cap Fund,2,0.836,2100.0,14.14,50.83,78.79,71.09,81.74
+M_INEP,Invesco India Smallcap Fund,3,0.781,2112.0,18.24,96.84,90.9,16.46,77.95
+M_PGSE,PGIM India Small Cap Fund,4,0.689,1862.0,12.36,53.78,72.7,52.49,63.29
+M_IDFM,Bandhan Small Cap Fund,5,0.63,1992.0,15.0,89.67,54.2,16.07,71.23
+M_MAAI,Mahindra Manulife Small Cap Fund,6,0.629,1464.0,13.4,77.62,58.87,33.69,59.08
+M_TRMU,TRUSTMF Small Cap Fund,7,0.623,772.0,13.65,83.99,39.88,50.18,51.2
+M_EDEC,Edelweiss Small Cap Fund,8,0.617,2088.0,9.73,60.61,33.33,46.76,74.62
+M_MOON,Motilal Oswal Small Cap Fund,9,0.579,1086.0,18.51,84.98,36.67,34.13,56.88
+M_UNSL,Union Small Cap Fund,10,0.562,2513.0,13.49,46.79,75.76,58.66,26.88
+M_UTSSA,UTI Small Cap Fund,11,0.558,1916.0,8.51,53.45,27.27,53.18,62.47
+M_AXMC,Axis Small Cap Fund,12,0.536,2562.0,11.29,63.35,51.32,12.78,70.47
+M_IDIS,LIC MF Small Cap Fund,13,0.423,2236.0,12.5,19.39,63.52,58.02,19.56
+M_ADICM,Aditya Birla SL Small Cap Fund,14,0.379,2644.0,11.66,34.38,60.61,40.94,16.1
+M_JMPT,JM Small Cap Fund,15,0.378,911.0,6.52,41.66,22.96,30.39,48.92
+M_NIMS,Nippon India Small Cap Fund,16,0.355,2644.0,8.91,56.71,30.09,11.2,45.11
+M_QUUS,Quantum Small Cap Fund,17,0.343,1140.0,7.57,61.97,18.66,3.97,53.86
+M_BARDN,Baroda BNP Paribas Small Cap Fund,18,0.331,1142.0,9.0,45.77,32.96,8.03,47.67
+M_DSPSM,DSP Small Cap Fund,19,0.324,2644.0,11.61,34.53,48.44,10.13,40.27
+M_QUNF,Quant Small Cap Fund,20,0.318,2642.0,9.55,62.58,39.18,11.16,24.6
+M_SUNSP,Sundaram Small Cap Fund,21,0.304,2644.0,10.06,22.42,45.45,39.1,18.08
+M_CANM,Canara Rob Small Cap Fund,22,0.296,2086.0,6.83,24.83,12.12,13.29,63.76
+M_MIPA,Mirae Asset Small Cap Fund,23,0.285,680.0,N/A (insufficient history),N/A (not ranked),27.79,33.6,43.88
+M_BAJFP,Bajaj Finserv Small Cap Fund,24,0.278,512.0,N/A (insufficient history),N/A (not ranked),37.46,25.58,42.64
+M_HEOI,Helios Small Cap Fund,25,0.255,384.0,N/A (insufficient history),N/A (not ranked),33.83,22.23,42.58
+M_TASC,Tata Small Cap Fund,26,0.237,2109.0,3.88,5.01,3.03,15.49,67.22
+M_SBILM,SBI Small Cap Fund,27,0.226,2644.0,7.98,17.21,18.06,4.15,55.39
+M_SACP,Samco Small Cap Fund,28,0.206,372.0,N/A (insufficient history),N/A (not ranked),38.67,N/A (not ranked),43.66
+M_LTES,HSBC Small Cap Fund,29,0.176,2520.0,9.7,23.69,36.36,6.43,21.78
+M_KOSM,Kotak Small Cap Fund,30,0.151,2644.0,7.34,16.22,21.21,6.6,31.5
+M_ICCDS,ICICI Pru Small Cap Fund,31,0.133,2644.0,6.51,7.27,15.15,17.93,26.81
+M_HDFSU,HDFC Small Cap Fund,32,0.111,2644.0,5.25,9.56,6.02,4.14,39.49
+M_FRSM,Franklin India Small Cap Fund,33,0.105,2644.0,5.74,23.22,9.09,9.31,21.01
+M_GRSF,Groww Small Cap Fund,34,0.104,315.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),43.41
+M_ABAA,Abakkus Small Cap Fund,35,0.101,273.0,N/A (insufficient history),N/A (not ranked),N/A (not ranked),N/A (not ranked),42.66

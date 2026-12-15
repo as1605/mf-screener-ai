@@ -1,139 +1,139 @@
 mfId,name,total_rank,final_score,avg_data_days,avg_cagr_3y,score_Claude,score_GPT,score_Gemini,score_Grok
-M_AXNM,Axis Multicap Fund,1,0.923,1670.0,18.78,83.65,71.88,84.16,82.69
-M_AXVV,Axis Value Fund,2,0.917,1698.0,16.81,80.41,72.16,81.38,85.72
-M_INXO,Invesco India Flexi Cap Fund,3,0.91,1614.0,16.59,76.52,66.64,105.99,75.16
-M_DSPVE,DSP Value Fund,4,0.888,1720.0,15.4,78.6,62.98,83.71,87.59
-M_ICCSF,ICICI Pru Focused Fund,5,0.886,2490.0,16.65,85.45,72.61,85.45,67.79
-M_INVC,Invesco India Focused Fund,6,0.864,1785.0,20.46,69.78,66.19,103.37,69.33
-M_HDCEQ,HDFC Flexi Cap Fund,7,0.857,2492.0,15.57,82.84,63.88,103.51,58.09
-M_MADN,Mahindra Manulife Multi Cap Fund,8,0.856,2095.0,15.51,77.71,63.53,82.71,78.39
-M_BOIX,Bank of India Flexi Cap Fund,9,0.848,1808.0,15.64,68.31,59.32,93.67,81.41
-M_ICIXD,ICICI Pru Flexi Cap Fund,10,0.837,1712.0,14.94,76.01,63.45,73.96,80.7
-M_HDCAC,HDFC Value Fund,11,0.834,2492.0,14.16,74.37,66.48,97.01,60.26
-M_KOTY,Kotak Focused Fund,12,0.81,1895.0,14.84,64.48,59.11,98.41,69.59
-M_HDFSO,HDFC Focused Fund,13,0.807,2492.0,15.22,85.82,66.46,93.56,44.12
-M_CAFF,Canara Rob Focused Fund,14,0.774,1728.0,13.32,60.28,58.59,81.65,75.33
-M_KOTMU,Kotak Multi Cap Fund,15,0.772,1694.0,14.5,75.36,61.4,56.36,76.46
-M_PARO,Parag Parikh Flexi Cap Fund,16,0.752,2456.0,11.94,58.53,50.63,75.18,84.66
-M_LTNA,HSBC Value Fund,17,0.75,2492.0,13.07,72.89,59.07,60.31,71.99
-M_LITI,LIC MF Multi Cap Fund,18,0.74,1376.0,16.2,65.18,59.23,67.46,70.3
-M_ADTUE,Aditya Birla SL Flexi Cap Fund,19,0.739,2492.0,14.72,67.41,63.32,73.1,58.56
-M_SBFQ,SBI Focused Fund,20,0.731,2495.0,15.26,61.16,55.38,78.42,67.46
-M_ITMU,ITI Multi Cap Fund,21,0.727,1911.0,15.48,67.78,61.48,86.62,46.6
-M_ICCYV,ICICI Pru Value Fund,22,0.723,2492.0,11.86,68.44,55.24,61.34,71.28
-M_WOCE,WOC Flexi Cap Fund,23,0.721,1457.0,14.06,67.14,60.05,48.11,75.88
-M_MAHD,Mahindra Manulife Focused Fund,24,0.714,1773.0,12.11,59.53,57.36,44.19,86.82
-M_BANK,Bank of India Multi Cap Fund,25,0.706,1263.0,15.46,70.81,50.69,53.91,74.82
-M_INTT,Invesco India Contra Fund,26,0.704,2492.0,14.17,60.28,55.93,52.5,78.67
-M_EDWU,Edelweiss Flexi Cap Fund,27,0.697,2302.0,13.5,62.39,58.66,62.3,63.75
-M_ITFF,ITI Flexi Cap Fund,28,0.692,1275.0,17.63,62.65,53.29,50.61,77.15
-M_ADYUM,Aditya Birla SL Multi-Cap Fund,29,0.685,1731.0,13.3,59.26,52.95,60.61,71.11
-M_KOQN,Kotak Contra Fund,30,0.682,2492.0,12.46,58.44,57.2,48.75,74.81
-M_ADTFU,Aditya Birla SL Focused Fund,31,0.673,2492.0,13.18,59.05,60.69,78.31,45.03
-M_ICPIU,ICICI Pru Multi Cap Fund,32,0.647,2492.0,12.03,69.2,51.59,51.79,58.42
-M_HSBD,HSBC Focused Fund,33,0.647,1803.0,12.73,55.08,51.42,65.88,60.93
-M_UNMI,Union Multicap Fund,34,0.636,1330.0,14.06,60.42,45.53,56.18,66.99
-M_WOMI,WOC Multi Cap Fund,35,0.635,1076.0,16.67,64.7,45.62,43.21,72.29
-M_IDBO,LIC MF Value Fund,36,0.631,1978.0,15.44,51.63,46.98,88.25,47.79
-M_IDFUM,Bandhan Multi Cap Fund,37,0.625,1681.0,11.72,57.98,51.05,45.44,67.11
-M_DSOF,DSP Focused Fund,38,0.621,2492.0,12.0,60.7,57.02,81.59,29.23
-M_BAFN,Bajaj Finserv Flexi Cap Fund,39,0.616,1112.0,16.94,64.7,44.32,40.37,70.15
-M_KOSN,Kotak Flexi Cap Fund,40,0.614,2492.0,11.52,53.12,48.21,62.06,59.06
-M_QUTO,Quant Flexi Cap Fund,41,0.604,2490.0,11.99,51.91,45.34,52.39,67.91
-M_AXMM,Axis Flexi Cap Fund,42,0.604,2050.0,13.8,48.75,49.38,94.84,34.01
-M_HSMY,HSBC Flexi Cap Fund,43,0.591,2492.0,14.44,63.22,54.65,60.57,36.16
-M_QUVN,Quant Value Fund,44,0.586,1678.0,12.08,52.32,48.67,50.25,59.55
-M_HSUA,HSBC Multi Cap Fund,45,0.586,1292.0,15.18,62.75,44.95,26.22,72.53
-M_JMUU,JM Flexi Cap Fund,46,0.583,2492.0,12.74,54.19,48.39,46.57,59.82
-M_UNOY,Union Value Fund,47,0.583,1952.0,9.65,51.44,44.57,42.85,69.68
-M_IDYS,Bandhan Focused Fund,48,0.582,2495.0,14.23,62.59,50.98,83.72,20.89
-M_ITFC,ITI Focused Fund,49,0.58,1164.0,15.58,63.11,42.13,31.22,69.95
-M_SBIUC,SBI Multicap Fund,50,0.573,1594.0,12.15,61.05,46.29,35.4,61.46
-M_UNOF,Union Focused Fund,51,0.573,1890.0,11.98,43.13,43.77,75.12,50.87
-M_MIFE,Mirae Asset Flexi Cap Fund,52,0.572,1269.0,12.55,56.39,46.94,36.96,63.29
-M_CAOQ,Canara Rob Flexi Cap Fund,53,0.555,2492.0,11.82,46.85,50.9,60.44,44.5
-M_NIML,Nippon India Multi Cap Fund,54,0.553,2492.0,11.93,67.87,48.74,47.3,37.05
-M_INMC,Invesco India Multicap Fund,55,0.549,2492.0,12.54,53.88,47.11,44.05,53.12
-M_HELF,Helios Flexi Cap Fund,56,0.546,1029.0,16.64,63.77,40.26,25.31,65.41
-M_IIFS,360 ONE Focused Fund,57,0.545,2326.0,11.19,45.23,43.87,41.58,65.38
-M_MOI3,Motilal Oswal Flexi Cap Fund,58,0.534,2372.0,15.74,60.68,54.79,51.09,27.39
-M_EDFC,Edelweiss Focused Fund,59,0.533,1459.0,11.87,47.13,44.27,43.73,57.86
-M_DSYE,DSP Flexi Cap Fund,60,0.533,2492.0,10.82,46.2,42.73,64.86,44.56
-M_TAQY,Tata Value Fund,61,0.529,2492.0,10.29,47.59,43.52,52.74,50.37
-M_ESEL,Navi Flexi Cap Fund,62,0.526,1988.0,11.14,44.35,39.57,77.87,38.3
-M_CAVO,Canara Rob Value Fund,63,0.516,1701.0,9.48,44.92,42.0,34.38,64.18
-M_PRPW,Sundaram Multi Cap Fund,64,0.511,2492.0,10.36,50.34,43.94,40.97,50.42
-M_PGAV,PGIM India Flexi Cap Fund,65,0.505,2294.0,11.28,37.51,45.8,64.48,40.24
-M_FREE,Franklin India Flexi Cap Fund,66,0.502,2492.0,10.46,49.43,47.27,39.94,45.33
-M_360E,360 ONE Flexicap Fund,67,0.5,1153.0,15.51,51.77,37.44,25.22,65.34
-M_HDCUI,HDFC Multi Cap Fund,68,0.497,1675.0,9.67,50.22,41.18,30.64,57.33
-M_UTFFO,UTI Focused Fund,69,0.496,1703.0,10.59,40.1,42.47,52.47,48.24
-M_BAMU,Baroda BNP Paribas Multi Cap Fund,70,0.49,2492.0,12.65,57.2,44.45,35.5,41.18
-M_NICY,Nippon India Focused Fund,71,0.488,2492.0,9.32,42.0,36.37,71.41,37.33
-M_ADTPV,Aditya Birla SL Value Fund,72,0.482,2492.0,11.13,55.37,45.33,47.51,30.29
-M_NIEV,Nippon India Value Fund,73,0.481,2492.0,9.94,52.23,41.62,34.95,46.68
-M_UTILO,UTI Value Fund,74,0.481,2492.0,11.51,52.23,51.79,35.76,33.85
-M_UNMN,Union Flexi Cap Fund,75,0.475,2492.0,11.13,47.48,47.35,47.56,32.63
-M_QUTT,Quant Focused Fund,76,0.47,2490.0,9.73,37.54,40.21,43.19,52.29
-M_MAHX,Mahindra Manulife Flexi Cap Fund,77,0.466,1703.0,9.62,44.31,40.51,34.62,50.86
-M_MOSN,Motilal Oswal Multi Cap Fund,78,0.465,828.0,21.74,56.47,17.59,41.91,61.56
-M_IDFMM,Bandhan Flexi Cap Fund,79,0.458,2495.0,11.24,44.1,48.01,59.9,20.36
-M_FRON,Franklin India Focused Equity Fund,80,0.449,2492.0,7.97,32.44,36.47,45.94,52.6
-M_INUI,Groww Value Fund,81,0.448,2247.0,10.06,50.49,44.26,63.12,13.64
-M_IDLV,Bandhan Value Fund,82,0.439,2495.0,10.62,45.57,43.74,38.84,34.0
-M_SBICO,SBI Contra Fund,83,0.434,2495.0,9.25,48.64,41.6,28.85,39.81
-M_OLDD,Old Bridge Focused Fund,84,0.429,962.0,12.5,48.54,15.09,47.43,56.48
-M_JMCR,JM Focused Fund,85,0.429,2492.0,10.32,50.61,36.25,46.1,30.05
-M_EDEWA,Edelweiss Multi Cap Fund,86,0.427,1045.0,14.21,51.1,35.83,9.12,57.11
-M_CAML,Canara Rob Multi Cap Fund,87,0.425,1128.0,12.63,47.55,36.53,12.31,56.65
-M_TAMC,Tata Flexi Cap Fund,88,0.418,1974.0,8.43,41.64,37.96,39.02,38.01
-M_ITVA,ITI Value Fund,89,0.411,1720.0,9.46,40.49,33.98,42.03,39.4
-M_MIMC,Mirae Asset Multicap Fund,90,0.406,1106.0,11.97,49.58,35.34,10.66,51.36
-M_MOI2,Motilal Oswal Focused Fund,91,0.404,2459.0,14.37,39.75,44.61,37.32,28.6
-M_QUTR,Quantum Value Fund,92,0.4,3114.0,9.51,40.39,41.29,56.67,16.25
-M_JMVA,JM Value Fund,93,0.394,2492.0,8.29,36.16,34.99,34.61,42.48
-M_SBUC,SBI Flexicap Fund,94,0.38,2495.0,8.57,25.86,30.48,51.7,40.01
-M_BARX,Baroda BNP Paribas Flexi Cap Fund,95,0.376,1444.0,10.58,35.71,33.41,24.21,46.9
-M_NIPIX,Nippon India Flexi Cap Fund,96,0.375,1706.0,9.15,34.86,31.96,30.36,44.41
-M_TATY,Tata Focused Fund,97,0.375,1860.0,7.72,25.21,27.08,54.33,41.11
-M_TEMO,Templeton India Value Fund,98,0.372,2492.0,8.68,39.21,39.63,33.13,28.31
-M_PGUG,PGIM India Multi Cap Fund,99,0.371,750.0,N/A (insufficient history),42.86,14.17,35.16,53.73
-M_PRLF,Sundaram Focused Fund,100,0.369,2492.0,9.98,30.48,38.52,26.89,41.14
-M_QUNC,Quant Multi Cap Fund,101,0.358,2490.0,7.59,22.56,27.26,17.24,65.92
-M_TAHU,Taurus Flexi Cap Fund,102,0.354,2492.0,11.58,39.12,37.94,51.53,10.93
-M_LILU,LIC MF Flexi Cap Fund,103,0.348,2492.0,10.97,34.72,38.75,50.39,13.01
-M_SUNRX,Sundaram Flexi Cap Fund,104,0.341,1425.0,8.54,31.59,34.11,20.72,41.31
-M_AXFO,Axis Focused Fund,105,0.337,2494.0,10.46,27.35,32.87,51.4,22.68
-M_TRMM,TRUSTMF Flexi Cap Fund,106,0.332,878.0,12.61,41.59,14.44,15.88,56.85
-M_UTIEY,UTI Flexi Cap Fund,107,0.313,2492.0,8.74,25.49,31.9,44.96,22.74
-M_TATUM,Tata Multicap Fund,108,0.27,1288.0,9.42,33.7,25.61,11.6,34.55
-M_TRMI,TRUSTMF Multi Cap Fund,109,0.261,446.0,N/A (insufficient history),50.66,N/A (not ranked),N/A (not ranked),44.97
-M_GRMT,Groww Multicap Fund,110,0.261,641.0,N/A (insufficient history),48.41,N/A (not ranked),N/A (not ranked),46.88
-M_FRANU,Franklin India Multi Cap Fund,111,0.26,792.0,N/A (insufficient history),30.84,12.19,12.6,49.26
-M_MIAU,Mirae Asset Focused Fund,112,0.257,1911.0,9.74,19.9,33.77,14.82,30.57
-M_BAJFI,Bajaj Finserv Multi Cap Fund,113,0.246,575.0,N/A (insufficient history),44.87,N/A (not ranked),N/A (not ranked),45.52
-M_IDB0,LIC MF Focused Fund,114,0.234,2048.0,8.33,20.68,24.88,38.02,15.98
-M_SUVY,Sundaram Value Fund,115,0.233,2492.0,6.07,24.42,28.65,28.79,14.77
-M_BNP5,Baroda BNP Paribas Focused Fund,116,0.226,2058.0,8.0,24.26,27.96,21.45,18.98
-M_SHRP,Shriram Flexi Cap Fund,117,0.204,1969.0,5.66,14.19,23.58,37.38,14.7
-M_MAMG,Mahindra Manulife Value Fund,118,0.203,572.0,N/A (insufficient history),32.02,N/A (not ranked),N/A (not ranked),43.8
-M_UNFL,Unifi Flexi Cap Fund,119,0.181,488.0,N/A (insufficient history),24.5,N/A (not ranked),N/A (not ranked),43.78
-M_DSPUP,DSP Multi Cap Fund,120,0.173,956.0,9.36,20.31,7.94,3.97,43.39
-M_NJFL,NJ Flexi Cap Fund,121,0.154,1091.0,6.49,15.95,21.46,2.78,25.9
-M_CAPI,Capitalmind Flexi Cap Fund,122,0.153,435.0,N/A (insufficient history),15.61,N/A (not ranked),N/A (not ranked),42.99
-M_BANV,Baroda BNP Paribas Value Fund,123,0.145,1174.0,7.81,15.09,18.2,3.6,27.16
-M_UTMUL,UTI Multi Cap Fund,124,0.144,504.0,N/A (insufficient history),13.83,N/A (not ranked),N/A (not ranked),41.75
-M_SACO,Samco Multi Cap Fund,125,0.143,678.0,N/A (insufficient history),10.14,N/A (not ranked),1.78,44.94
-M_JIOF,JioBlackRock Flexi Cap Fund,126,0.14,371.0,N/A (insufficient history),13.77,N/A (not ranked),N/A (not ranked),40.69
-M_THEA,The Wealth Company Flexi Cap Fund,127,0.13,371.0,N/A (insufficient history),10.96,N/A (not ranked),N/A (not ranked),40.19
-M_ABAU,Abakkus Flexi Cap Fund,128,0.113,344.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),44.65
-M_OLDX,Old Bridge Flexi Cap Fund,129,0.105,277.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),42.21
-M_SAMC,Samco Flexi Cap Fund,130,0.059,1623.0,-5.26,6.63,15.91,5.54,9.46
-M_ALPF,AlphaGrep Flexi Cap Fund,131,0.0,113.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
-M_ICROO,ICICI Pru Contra Fund,132,0.0,50.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
-M_BANNU,Bandhan Contra Fund,133,0.0,92.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
-M_BANOT,Bank of India Value Fund,134,0.0,78.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
-M_NJVL,NJ Value Fund,135,0.0,127.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
-M_MOCG,Motilal Oswal Contra Fund,136,0.0,183.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
-M_QUUP,Quantum Flexi Cap Fund,137,0.0,85.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
-M_THLT,The Wealth Company Multi Cap Fund,138,0.0,78.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_AXNM,Axis Multicap Fund,1,0.924,1677.0,17.99,83.75,72.11,83.92,82.83
+M_AXVV,Axis Value Fund,2,0.921,1700.0,15.95,81.65,72.07,81.49,85.52
+M_INXO,Invesco India Flexi Cap Fund,3,0.904,1621.0,16.31,74.46,66.46,105.28,75.55
+M_ICCSF,ICICI Pru Focused Fund,4,0.887,2492.0,16.48,86.47,72.61,84.74,67.66
+M_DSPVE,DSP Value Fund,5,0.869,1722.0,15.08,72.86,62.56,83.39,87.36
+M_INVC,Invesco India Focused Fund,6,0.867,1787.0,19.9,71.09,65.82,103.14,69.59
+M_HDCEQ,HDFC Flexi Cap Fund,7,0.864,2494.0,15.5,84.04,63.83,104.48,58.21
+M_ICIXD,ICICI Pru Flexi Cap Fund,8,0.839,1714.0,14.86,77.71,62.87,73.72,80.67
+M_HDCAC,HDFC Value Fund,9,0.832,2494.0,13.76,74.25,66.27,96.78,60.13
+M_MADN,Mahindra Manulife Multi Cap Fund,10,0.822,2097.0,14.35,77.33,63.6,70.24,77.38
+M_KOTY,Kotak Focused Fund,11,0.817,1897.0,14.46,67.96,58.81,97.52,69.48
+M_HDFSO,HDFC Focused Fund,12,0.812,2494.0,15.32,86.11,66.39,95.27,44.12
+M_BOIX,Bank of India Flexi Cap Fund,13,0.811,1810.0,14.51,68.48,59.49,78.42,80.65
+M_CAFF,Canara Rob Focused Fund,14,0.78,1729.0,13.05,63.34,58.33,80.76,75.34
+M_PARO,Parag Parikh Flexi Cap Fund,15,0.771,2457.0,11.72,58.86,50.52,82.78,84.39
+M_KOTMU,Kotak Multi Cap Fund,16,0.768,1696.0,13.51,75.96,60.76,55.9,75.94
+M_LITI,LIC MF Multi Cap Fund,17,0.767,1383.0,16.21,66.62,59.54,74.64,71.46
+M_ICCYV,ICICI Pru Value Fund,18,0.761,2494.0,11.34,68.11,55.43,77.94,70.68
+M_WOCE,WOC Flexi Cap Fund,19,0.749,1464.0,13.6,65.92,60.47,60.81,75.83
+M_ADTUE,Aditya Birla SL Flexi Cap Fund,20,0.741,2494.0,13.99,68.77,63.12,73.57,57.93
+M_LTNA,HSBC Value Fund,21,0.741,2494.0,12.2,70.55,58.66,60.87,71.11
+M_ITMU,ITI Multi Cap Fund,22,0.729,1913.0,14.7,68.95,61.93,86.08,46.16
+M_SBFQ,SBI Focused Fund,23,0.728,2496.0,14.56,61.1,54.81,79.97,65.99
+M_MAHD,Mahindra Manulife Focused Fund,24,0.723,1775.0,11.45,61.61,57.49,45.35,86.72
+M_INTT,Invesco India Contra Fund,25,0.711,2494.0,13.66,62.54,56.5,51.89,78.39
+M_ITFF,ITI Flexi Cap Fund,26,0.699,1282.0,16.94,64.56,53.81,50.8,77.0
+M_EDWU,Edelweiss Flexi Cap Fund,27,0.697,2303.0,12.78,63.1,58.47,62.19,63.48
+M_ADYUM,Aditya Birla SL Multi-Cap Fund,28,0.686,1733.0,12.78,59.71,52.88,60.61,70.93
+M_KOQN,Kotak Contra Fund,29,0.682,2494.0,11.79,58.35,57.16,48.95,74.51
+M_ADTFU,Aditya Birla SL Focused Fund,30,0.68,2494.0,12.78,60.68,60.64,79.08,44.97
+M_BANK,Bank of India Multi Cap Fund,31,0.674,1270.0,14.5,69.45,50.14,44.67,73.81
+M_HSBD,HSBC Focused Fund,32,0.666,1804.0,12.92,59.56,52.42,64.71,62.42
+M_KOSN,Kotak Flexi Cap Fund,33,0.658,2494.0,11.18,53.96,48.48,78.43,59.4
+M_ICPIU,ICICI Pru Multi Cap Fund,34,0.651,2494.0,11.31,70.1,51.45,53.24,57.97
+M_UNMI,Union Multicap Fund,35,0.643,1337.0,13.96,61.06,46.11,56.38,67.75
+M_IDBO,LIC MF Value Fund,36,0.641,1980.0,15.2,55.74,46.51,86.85,48.41
+M_WOMI,WOC Multi Cap Fund,37,0.633,1084.0,16.12,63.87,46.07,43.06,72.3
+M_DSOF,DSP Focused Fund,38,0.624,2494.0,11.73,62.02,57.18,80.58,29.35
+M_IDFUM,Bandhan Multi Cap Fund,39,0.613,1683.0,10.76,56.82,49.93,45.15,66.16
+M_AXMM,Axis Flexi Cap Fund,40,0.612,2052.0,13.65,51.08,49.74,94.38,34.24
+M_BAFN,Bajaj Finserv Flexi Cap Fund,41,0.612,1119.0,16.51,62.99,44.55,41.05,69.81
+M_QUTO,Quant Flexi Cap Fund,42,0.608,2492.0,10.76,54.68,44.64,53.49,66.58
+M_HSMY,HSBC Flexi Cap Fund,43,0.593,2494.0,13.95,64.43,55.38,58.74,36.04
+M_MIFE,Mirae Asset Flexi Cap Fund,44,0.592,1276.0,12.08,54.43,47.0,47.86,63.18
+M_INMC,Invesco India Multicap Fund,45,0.591,2494.0,12.56,55.14,47.46,57.88,53.98
+M_IDYS,Bandhan Focused Fund,46,0.588,2496.0,13.4,63.56,51.12,85.24,20.64
+M_UNOY,Union Value Fund,47,0.587,1953.0,9.42,52.68,45.03,42.28,69.83
+M_QUVN,Quant Value Fund,48,0.586,1680.0,10.28,55.24,47.2,51.67,57.4
+M_HSUA,HSBC Multi Cap Fund,49,0.582,1299.0,14.4,62.64,45.25,24.76,72.24
+M_UNOF,Union Focused Fund,50,0.58,1892.0,11.8,45.89,44.09,74.18,50.93
+M_JMUU,JM Flexi Cap Fund,51,0.578,2494.0,12.1,53.21,48.01,47.04,59.18
+M_SBIUC,SBI Multicap Fund,52,0.576,1601.0,12.04,59.41,46.65,37.78,61.77
+M_ITFC,ITI Focused Fund,53,0.576,1171.0,14.6,61.3,42.95,31.34,69.29
+M_CAOQ,Canara Rob Flexi Cap Fund,54,0.563,2494.0,11.53,49.32,51.07,60.42,44.36
+M_NIML,Nippon India Multi Cap Fund,55,0.556,2494.0,11.58,68.75,48.93,47.73,36.86
+M_HELF,Helios Flexi Cap Fund,56,0.547,1036.0,16.23,64.32,40.17,25.24,65.57
+M_IIFS,360 ONE Focused Fund,57,0.541,2328.0,10.72,45.59,43.75,40.39,64.71
+M_EDFC,Edelweiss Focused Fund,58,0.536,1466.0,11.15,48.08,43.97,43.62,58.22
+M_DSYE,DSP Flexi Cap Fund,59,0.536,2494.0,10.41,47.71,42.4,64.62,44.54
+M_MOI3,Motilal Oswal Flexi Cap Fund,60,0.534,2373.0,15.12,62.55,54.51,49.45,27.68
+M_CAVO,Canara Rob Value Fund,61,0.514,1703.0,8.64,44.87,41.5,35.3,63.43
+M_PGAV,PGIM India Flexi Cap Fund,62,0.511,2296.0,11.12,40.34,45.22,64.64,40.15
+M_UNMN,Union Flexi Cap Fund,63,0.509,2494.0,10.78,46.49,48.07,62.04,32.52
+M_NICY,Nippon India Focused Fund,64,0.505,2494.0,9.38,44.61,38.06,71.45,37.94
+M_TAQY,Tata Value Fund,65,0.505,2494.0,9.61,48.84,43.14,42.49,49.75
+M_FREE,Franklin India Flexi Cap Fund,66,0.504,2494.0,9.99,50.87,47.29,39.61,44.86
+M_HDCUI,HDFC Multi Cap Fund,67,0.503,1678.0,9.28,51.16,41.94,30.43,57.68
+M_PRPW,Sundaram Multi Cap Fund,68,0.503,2494.0,9.84,50.68,44.11,37.1,50.54
+M_UTFFO,UTI Focused Fund,69,0.502,1705.0,10.25,42.24,42.27,52.35,48.34
+M_ADTPV,Aditya Birla SL Value Fund,70,0.487,2494.0,10.37,56.96,45.35,47.7,30.24
+M_BAMU,Baroda BNP Paribas Multi Cap Fund,71,0.481,2494.0,11.88,56.47,43.76,34.37,40.65
+M_UTILO,UTI Value Fund,72,0.479,2494.0,10.93,52.2,50.96,37.28,33.26
+M_NIEV,Nippon India Value Fund,73,0.479,2494.0,8.95,52.76,41.27,34.95,46.21
+M_QUTT,Quant Focused Fund,74,0.477,2492.0,9.16,39.86,39.71,44.92,51.49
+M_360E,360 ONE Flexicap Fund,75,0.474,1160.0,14.72,52.67,36.8,15.2,64.77
+M_MOSN,Motilal Oswal Multi Cap Fund,76,0.471,835.0,22.12,58.44,17.72,41.79,61.73
+M_ESEL,Navi Flexi Cap Fund,77,0.465,1990.0,10.63,47.22,39.13,50.43,37.62
+M_MAHX,Mahindra Manulife Flexi Cap Fund,78,0.465,1705.0,9.0,44.82,40.03,33.9,51.01
+M_FRON,Franklin India Focused Equity Fund,79,0.462,2494.0,7.88,34.96,37.07,46.98,52.88
+M_IDFMM,Bandhan Flexi Cap Fund,80,0.453,2496.0,10.66,44.08,47.45,59.04,20.14
+M_INUI,Groww Value Fund,81,0.442,2249.0,9.06,48.14,44.0,64.13,13.46
+M_IDLV,Bandhan Value Fund,82,0.433,2496.0,9.79,45.42,43.31,38.41,33.35
+M_JMCR,JM Focused Fund,83,0.432,2494.0,10.0,51.49,36.03,45.86,30.56
+M_SBICO,SBI Contra Fund,84,0.427,2496.0,8.61,47.95,41.27,28.79,38.85
+M_EDEWA,Edelweiss Multi Cap Fund,85,0.422,1052.0,13.6,48.89,35.75,9.56,57.59
+M_CAML,Canara Rob Multi Cap Fund,86,0.419,1134.0,12.1,45.61,36.28,12.35,56.92
+M_TAMC,Tata Flexi Cap Fund,87,0.415,1976.0,7.91,40.68,38.09,38.97,37.72
+M_ITVA,ITI Value Fund,88,0.414,1722.0,8.4,41.98,33.74,42.4,38.89
+M_MOI2,Motilal Oswal Focused Fund,89,0.414,2461.0,14.26,41.4,46.18,37.08,28.49
+M_QUTR,Quantum Value Fund,90,0.404,3115.0,8.88,42.02,40.62,57.72,16.04
+M_JMVA,JM Value Fund,91,0.395,2494.0,7.54,37.26,34.83,34.38,42.09
+M_MIMC,Mirae Asset Multicap Fund,92,0.395,1113.0,11.32,46.69,34.94,10.71,51.34
+M_OLDD,Old Bridge Focused Fund,93,0.394,970.0,12.4,44.35,15.01,38.36,56.16
+M_TATY,Tata Focused Fund,94,0.388,1862.0,7.22,27.29,27.75,55.29,41.56
+M_PGUG,PGIM India Multi Cap Fund,95,0.382,757.0,N/A (insufficient history),44.81,15.19,35.73,53.9
+M_TEMO,Templeton India Value Fund,96,0.379,2494.0,8.0,41.73,38.92,34.63,27.8
+M_NIPIX,Nippon India Flexi Cap Fund,97,0.378,1708.0,8.57,36.33,31.45,30.65,44.37
+M_BARX,Baroda BNP Paribas Flexi Cap Fund,98,0.374,1451.0,9.9,34.6,33.28,25.15,46.69
+M_PRLF,Sundaram Focused Fund,99,0.374,2494.0,9.46,32.28,38.25,28.06,40.74
+M_LILU,LIC MF Flexi Cap Fund,100,0.37,2494.0,11.35,40.18,40.69,49.09,13.38
+M_TAHU,Taurus Flexi Cap Fund,101,0.364,2494.0,10.84,41.28,38.42,52.24,10.86
+M_QUNC,Quant Multi Cap Fund,102,0.36,2492.0,6.3,23.82,27.25,18.42,64.5
+M_SBUC,SBI Flexicap Fund,103,0.353,2496.0,8.38,28.09,30.59,37.58,39.97
+M_AXFO,Axis Focused Fund,104,0.341,2496.0,10.31,27.6,33.43,51.18,22.97
+M_SUNRX,Sundaram Flexi Cap Fund,105,0.339,1432.0,8.32,30.18,34.56,20.56,41.79
+M_TRMM,TRUSTMF Flexi Cap Fund,106,0.329,885.0,12.67,40.12,14.7,16.05,56.84
+M_UTIEY,UTI Flexi Cap Fund,107,0.316,2494.0,8.52,26.72,31.71,44.56,22.95
+M_GRMT,Groww Multicap Fund,108,0.267,647.0,N/A (insufficient history),50.84,N/A (not ranked),N/A (not ranked),46.96
+M_TATUM,Tata Multicap Fund,109,0.267,1295.0,8.92,32.41,25.56,11.52,34.84
+M_MIAU,Mirae Asset Focused Fund,110,0.257,1913.0,9.26,21.5,33.2,14.61,29.99
+M_FRANU,Franklin India Multi Cap Fund,111,0.257,798.0,N/A (insufficient history),30.21,12.16,12.66,49.23
+M_TRMI,TRUSTMF Multi Cap Fund,112,0.253,453.0,N/A (insufficient history),48.22,N/A (not ranked),N/A (not ranked),44.97
+M_SUVY,Sundaram Value Fund,113,0.237,2494.0,5.78,26.05,28.52,28.6,14.77
+M_BAJFI,Bajaj Finserv Multi Cap Fund,114,0.237,581.0,N/A (insufficient history),42.06,N/A (not ranked),N/A (not ranked),45.52
+M_BNP5,Baroda BNP Paribas Focused Fund,115,0.23,2060.0,7.58,25.54,28.26,21.1,19.05
+M_IDB0,LIC MF Focused Fund,116,0.218,2050.0,8.18,21.55,25.23,29.87,16.14
+M_SHRP,Shriram Flexi Cap Fund,117,0.206,1971.0,4.86,15.07,23.22,37.5,14.68
+M_MAMG,Mahindra Manulife Value Fund,118,0.191,578.0,N/A (insufficient history),28.01,N/A (not ranked),N/A (not ranked),43.59
+M_UNFL,Unifi Flexi Cap Fund,119,0.179,494.0,N/A (insufficient history),23.59,N/A (not ranked),N/A (not ranked),43.88
+M_DSPUP,DSP Multi Cap Fund,120,0.173,964.0,9.53,20.16,7.94,3.91,43.72
+M_NJFL,NJ Flexi Cap Fund,121,0.15,1098.0,5.58,13.97,22.01,2.58,26.15
+M_CAPI,Capitalmind Flexi Cap Fund,122,0.144,441.0,N/A (insufficient history),12.68,N/A (not ranked),N/A (not ranked),42.9
+M_SACO,Samco Multi Cap Fund,123,0.139,685.0,N/A (insufficient history),8.83,N/A (not ranked),1.82,44.96
+M_UTMUL,UTI Multi Cap Fund,124,0.137,511.0,N/A (insufficient history),11.14,N/A (not ranked),N/A (not ranked),42.15
+M_BANV,Baroda BNP Paribas Value Fund,125,0.137,1181.0,7.09,13.08,17.85,3.61,27.04
+M_JIOF,JioBlackRock Flexi Cap Fund,126,0.121,378.0,N/A (insufficient history),7.15,N/A (not ranked),N/A (not ranked),40.6
+M_THEA,The Wealth Company Flexi Cap Fund,127,0.117,378.0,N/A (insufficient history),6.31,N/A (not ranked),N/A (not ranked),40.29
+M_ABAU,Abakkus Flexi Cap Fund,128,0.113,350.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),44.65
+M_OLDX,Old Bridge Flexi Cap Fund,129,0.105,284.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),42.12
+M_SAMC,Samco Flexi Cap Fund,130,0.062,1630.0,-6.12,7.64,16.01,5.61,9.45
+M_ALPF,AlphaGrep Flexi Cap Fund,131,0.0,120.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_ICROO,ICICI Pru Contra Fund,132,0.0,57.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_BANNU,Bandhan Contra Fund,133,0.0,99.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_BANOT,Bank of India Value Fund,134,0.0,85.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_NJVL,NJ Value Fund,135,0.0,134.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_MOCG,Motilal Oswal Contra Fund,136,0.0,190.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_QUUP,Quantum Flexi Cap Fund,137,0.0,92.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
+M_THLT,The Wealth Company Multi Cap Fund,138,0.0,85.0,N/A (insufficient history),0.0,N/A (not ranked),N/A (not ranked),N/A (not ranked)
