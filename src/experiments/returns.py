@@ -28,7 +28,7 @@ RANKS_DIR = ROOT / "results" / "ranks"
 MIN_DATA_DAYS = 1000
 
 UNIVERSES = {
-    "Mid Cap":      ["Mid Cap Fund"],
+    "Mid Cap":      ["Mid Cap Fund", "Large & Mid Cap Fund"],
     "Small Cap":    ["Small Cap Fund"],
     "Multi Asset":  ["Multi Asset Allocation Fund"],
     "Total Market": ["Flexi Cap Fund", "Multi Cap Fund", "Focused Fund", "Value Fund", "Contra Fund"],
@@ -265,7 +265,7 @@ def main():
 
     table = compute_pairwise_table(result, args.start)
     if table is not None:
-        print(f"\nAUM-Weighted Pairwise Accuracy (avg_data_days >= {MIN_DATA_DAYS}, Mid Cap excludes Large & Mid Cap):")
+        print(f"\nAUM-Weighted Pairwise Accuracy (avg_data_days >= {MIN_DATA_DAYS}, all models ranked):")
         print(table.to_string())
 
 
