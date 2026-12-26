@@ -178,6 +178,13 @@ def compute_pairwise_table(
         sub["avg_data_days"] = pd.to_numeric(sub["avg_data_days"], errors="coerce")
         sub = sub[sub["avg_data_days"] >= min_data_days].copy()
 
+        model_cols = ["score_Claude", "score_GPT", "score_Gemini", "score_Grok"]
+        present_model_cols = [c for c in model_cols if c in sub.columns]
+        for c in present_model_cols:
+            sub[c] = pd.to_numeric(sub[c], errors="coerce")
+        if present_model_cols:
+            sub = sub.dropna(subset=present_model_cols).copy()
+
         row = {"Market": f"{market} (n={len(sub)})"}
         for label, col, higher_is_better in metrics:
             if col not in sub.columns:
