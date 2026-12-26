@@ -184,12 +184,26 @@ def build_xirr_tables(dates: list[str] | None = None) -> tuple[pd.DataFrame, pd.
         for mf_id in top_funds(results, rank_column)
     })
 
-    charts = {mf_id: clean_chart(provider.fetch_mf_chart(mf_id, duration="max")) for mf_id in fund_ids}
+    last_ts = pd.Timestamp(dates[-1], tz="UTC")
+
+    def get_mf_series(mf_id: str) -> pd.Series:
+        s = clean_chart(provider.fetch_mf_chart(mf_id, duration="max"))
+        if s.empty or s.index.max() < last_ts:
+            s = clean_chart(provider.fetch_mf_chart(mf_id, duration="max", force_refresh=True))
+        return s
+
+    def get_index_series(index_id: str) -> pd.Series:
+        s = clean_chart(provider.fetch_index_chart(index_id))
+        if s.empty or s.index.max() < last_ts:
+            s = clean_chart(provider.fetch_index_chart(index_id, force_refresh=True))
+        return s
+
+    charts = {mf_id: get_mf_series(mf_id) for mf_id in fund_ids}
     if any(chart.empty for chart in charts.values()):
         missing = [mf_id for mf_id, chart in charts.items() if chart.empty]
         raise ValueError(f"No NAV history returned for: {', '.join(missing)}")
     benchmark_charts = {
-        name: clean_chart(provider.fetch_index_chart(index_id))
+        name: get_index_series(index_id)
         for name, index_id in BENCHMARKS.items()
     }
     if any(chart.empty for chart in benchmark_charts.values()):
