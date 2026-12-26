@@ -36,16 +36,16 @@ if os.path.exists(xirr_path):
             return f"{val:.2f}%" if pd.notnull(val) else "N/A"
 
         rows_spec = [
-            ("Small Cap", "NIFTY Smallcap 250", "NIFTY Smallcap 250"),
-            ("Mid Cap", "NIFTY Midcap 150", "NIFTY Midcap 150"),
-            ("Total Market", "NIFTY 500", "NIFTY 500"),
-            ("Multi Asset", None, "(Mixed Asset)"),
+            ("Small Cap", "Small Cap_Index", "NIFTY Smallcap 250"),
+            ("Mid Cap", "Mid Cap_Index", "NIFTY Midcap 150"),
+            ("Total Market", "Total Market_Index", "NIFTY 500"),
+            ("Multi Asset", "Multi Asset_Index", "20% Gold + 10% Debt + 40% N500 + 30% N50"),
         ]
         for cat, bench_col, bench_label in rows_spec:
             strat = fmt_xirr(latest_xirr.get(cat))
             r3y = fmt_xirr(latest_xirr.get(f"{cat}_rank_3y"))
             raum = fmt_xirr(latest_xirr.get(f"{cat}_rank_aum"))
-            bench = fmt_xirr(latest_xirr.get(bench_col)) if bench_col else "N/A"
+            bench = fmt_xirr(latest_xirr.get(bench_col))
             index_content += f"| **{cat}** | {strat} | {r3y} | {raum} | {bench} | {bench_label} |\n"
         index_content += "\n"
 

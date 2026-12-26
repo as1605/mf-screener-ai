@@ -327,8 +327,9 @@ def format_xirr_sheet(ws, df: pd.DataFrame, nrows: int) -> None:
     fmt_divider = cellFormat(borders=Borders(right=divider))
     ranges = []
     for column in divider_columns:
-        column_letter = _col_index_to_a1(df.columns.get_loc(column))
-        ranges.append((f"{column_letter}1:{column_letter}{nrows}", fmt_divider))
+        if column in df.columns:
+            column_letter = _col_index_to_a1(df.columns.get_loc(column))
+            ranges.append((f"{column_letter}1:{column_letter}{nrows}", fmt_divider))
     
     if ranges:
         format_cell_ranges(ws, ranges)

@@ -25,6 +25,18 @@ MIN_DATA_DAYS = 1000
 DAY_COUNT = 365.2425
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SECTORS = ("Mid Cap", "Multi Asset", "Small Cap", "Total Market")
+SECTOR_BENCHMARKS = {
+    "Mid Cap": "NIFTY Midcap 150",
+    "Small Cap": "NIFTY Smallcap 250",
+    "Total Market": "NIFTY 500",
+}
+MULTI_ASSET_DEBT_ANNUAL_RETURN = 0.07
+MULTI_ASSET_SLEEVES = (
+    ("Gold", 0.20),
+    ("DEBT_7PCT", 0.10),
+    ("NIFTY 500", 0.40),
+    ("NIFTY 50", 0.30),
+)
 BENCHMARKS = {
     "NIFTY 50": ".NSEI",
     "NIFTY 500": ".NIFTY500",
@@ -184,10 +196,19 @@ def build_xirr_tables(dates: list[str] | None = None) -> tuple[pd.DataFrame, pd.
         missing = [name for name, chart in benchmark_charts.items() if chart.empty]
         raise ValueError(f"No NAV history returned for benchmarks: {', '.join(missing)}")
 
+    first_ts = pd.Timestamp(dates[0], tz="UTC")
+    debt_series = pd.Series(
+        [(1.0 + MULTI_ASSET_DEBT_ANNUAL_RETURN) ** ((pd.Timestamp(d, tz="UTC") - first_ts).days / DAY_COUNT) for d in dates],
+        index=pd.DatetimeIndex([pd.Timestamp(d, tz="UTC") for d in dates]),
+    )
+    sleeve_charts = {**benchmark_charts, "DEBT_7PCT": debt_series}
+
     units: dict[str, dict[str, float]] = defaultdict(lambda: defaultdict(float))
     transactions: dict[str, list[tuple[pd.Timestamp, float]]] = defaultdict(list)
     benchmark_units = defaultdict(float)
     benchmark_transactions: dict[str, list[tuple[pd.Timestamp, float]]] = defaultdict(list)
+    multi_asset_units = defaultdict(float)
+    multi_asset_transactions: list[tuple[pd.Timestamp, float]] = []
     rows: list[dict[str, object]] = []
     for date in dates:
         for algorithm, (results, rank_column) in run_results[date].items():
@@ -203,6 +224,21 @@ def build_xirr_tables(dates: list[str] | None = None) -> tuple[pd.DataFrame, pd.
             terminal_value = benchmark_units[name] * nav_as_of(chart, date, name)
             rate = xirr([*benchmark_transactions[name], (pd.Timestamp(date), terminal_value)])
             row[name] = np.nan if rate is None else rate * 100
+
+        for sleeve_name, weight in MULTI_ASSET_SLEEVES:
+            amount = INVESTMENT_PER_RUN * weight
+            multi_asset_units[sleeve_name] += amount / nav_as_of(sleeve_charts[sleeve_name], date, sleeve_name)
+            multi_asset_transactions.append((pd.Timestamp(date), -amount))
+        ma_terminal = sum(
+            held_units * nav_as_of(sleeve_charts[sleeve_name], date, sleeve_name)
+            for sleeve_name, held_units in multi_asset_units.items()
+        )
+        ma_rate = xirr([*multi_asset_transactions, (pd.Timestamp(date), ma_terminal)])
+        row["Multi Asset_Index"] = np.nan if ma_rate is None else ma_rate * 100
+
+        for sector, bench_name in SECTOR_BENCHMARKS.items():
+            row[f"{sector}_Index"] = row.get(bench_name, np.nan)
+
         for algorithm, holdings in units.items():
             terminal_value = sum(held_units * nav_as_of(charts[mf_id], date, mf_id) for mf_id, held_units in holdings.items())
             rate = xirr([*transactions[algorithm], (pd.Timestamp(date), terminal_value)])
@@ -212,16 +248,16 @@ def build_xirr_tables(dates: list[str] | None = None) -> tuple[pd.DataFrame, pd.
     scores = pd.DataFrame(rows)
     individual_cols = sorted(
         c for c in scores.columns
-        if c not in {"date", *BENCHMARKS} and not c.endswith(("_rank_3y", "_rank_aum"))
+        if c not in {"date", *BENCHMARKS} and not c.endswith(("_Index", "_rank_3y", "_rank_aum"))
     )
     comparison_cols = [
         col
         for sector in SECTORS
-        for col in (sector, f"{sector}_rank_3y", f"{sector}_rank_aum")
+        for col in (sector, f"{sector}_Index", f"{sector}_rank_3y", f"{sector}_rank_aum")
         if col in scores.columns
     ]
     individual = scores.reindex(columns=["date", *BENCHMARKS, *individual_cols])
-    comparison = scores.reindex(columns=["date", *BENCHMARKS, *comparison_cols])
+    comparison = scores.reindex(columns=["date", *comparison_cols])
     return individual, comparison
 
 
