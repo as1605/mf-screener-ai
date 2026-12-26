@@ -45,7 +45,7 @@ def load_algo_ranks(target_date: str) -> pd.Series:
 
     frames = []
     for path in sorted(RANKS_DIR.glob("*.csv")):
-        if path.name == "xirr.csv":
+        if path.name in {"xirr.csv", "xirr_comparison.csv"}:
             continue
         try:
             df = pd.read_csv(path)

@@ -21,8 +21,10 @@ RANKS_DIR = RESULTS_DIR / "ranks"
 BRANCH_DATE_PREFIX = "date/"
 INVESTMENT_PER_RUN = 1000.0
 TOP_FUNDS = 4
+MIN_DATA_DAYS = 1000
 DAY_COUNT = 365.2425
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+SECTORS = ("Mid Cap", "Multi Asset", "Small Cap", "Total Market")
 BENCHMARKS = {
     "NIFTY 50": ".NSEI",
     "NIFTY 500": ".NIFTY500",
@@ -121,9 +123,48 @@ def xirr(cashflows: list[tuple[pd.Timestamp, float]]) -> float | None:
     return (low + high) / 2
 
 
-def build_xirr_scores(dates: list[str] | None = None) -> pd.DataFrame:
+def add_baseline_rankings(
+    run_results: dict[str, dict[str, tuple[pd.DataFrame, str]]],
+    aum_map: dict[str, float],
+    subsector_map: dict[str, str],
+) -> None:
+    """Attach weekly rank_3y and rank_aum baseline rankings to run_results."""
+    for rankings in run_results.values():
+        for sector in SECTORS:
+            if sector not in rankings:
+                continue
+            df, _ = rankings[sector]
+            sub = df.copy()
+            sub["avg_data_days"] = pd.to_numeric(sub["avg_data_days"], errors="coerce")
+            sub["avg_cagr_3y"] = pd.to_numeric(sub["avg_cagr_3y"], errors="coerce")
+            sub["aum"] = pd.to_numeric(sub["mfId"].map(aum_map), errors="coerce")
+            sub["subsector"] = sub["mfId"].map(subsector_map)
+
+            sub = sub[sub["avg_data_days"] >= MIN_DATA_DAYS].copy()
+            if sector == "Mid Cap":
+                sub = sub[sub["subsector"] == "Mid Cap Fund"]
+
+            s3 = sub.dropna(subset=["avg_cagr_3y"]).sort_values("avg_cagr_3y", ascending=False).copy()
+            s3["rank_3y"] = range(1, len(s3) + 1)
+            rankings[f"{sector}_rank_3y"] = (s3, "rank_3y")
+
+            sa = sub.dropna(subset=["aum"]).sort_values("aum", ascending=False).copy()
+            sa["rank_aum"] = range(1, len(sa) + 1)
+            rankings[f"{sector}_rank_aum"] = (sa, "rank_aum")
+
+
+def build_xirr_tables(dates: list[str] | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Return (individual_breakdowns_df, comparison_df) across all weekly runs."""
     dates = dates or get_run_dates()
     run_results = {date: read_portfolio_rankings(date) for date in dates}
+
+    # A dedicated cache avoids refetching NAVs on subsequent scorecard rebuilds.
+    provider = MfDataProvider(base_dir=str(ROOT_DIR / "data"), date="xirr")
+    all_mf = provider.fetch_all_mf_list()
+    aum_map = all_mf.set_index("mfId")["aum"].to_dict()
+    subsector_map = all_mf.set_index("mfId")["subsector"].to_dict()
+    add_baseline_rankings(run_results, aum_map, subsector_map)
+
     fund_ids = sorted({
         mf_id
         for rankings in run_results.values()
@@ -131,8 +172,6 @@ def build_xirr_scores(dates: list[str] | None = None) -> pd.DataFrame:
         for mf_id in top_funds(results, rank_column)
     })
 
-    # A dedicated cache avoids refetching NAVs on subsequent scorecard rebuilds.
-    provider = MfDataProvider(base_dir=str(ROOT_DIR / "data"), date="xirr")
     charts = {mf_id: clean_chart(provider.fetch_mf_chart(mf_id, duration="max")) for mf_id in fund_ids}
     if any(chart.empty for chart in charts.values()):
         missing = [mf_id for mf_id, chart in charts.items() if chart.empty]
@@ -169,15 +208,34 @@ def build_xirr_scores(dates: list[str] | None = None) -> pd.DataFrame:
             rate = xirr([*transactions[algorithm], (pd.Timestamp(date), terminal_value)])
             row[algorithm] = np.nan if rate is None else rate * 100
         rows.append(row)
+
     scores = pd.DataFrame(rows)
-    portfolio_columns = sorted(c for c in scores.columns if c not in {"date", *BENCHMARKS})
-    return scores.reindex(columns=["date", *BENCHMARKS, *portfolio_columns])
+    individual_cols = sorted(
+        c for c in scores.columns
+        if c not in {"date", *BENCHMARKS} and not c.endswith(("_rank_3y", "_rank_aum"))
+    )
+    comparison_cols = [
+        col
+        for sector in SECTORS
+        for col in (sector, f"{sector}_rank_3y", f"{sector}_rank_aum")
+        if col in scores.columns
+    ]
+    individual = scores.reindex(columns=["date", *BENCHMARKS, *individual_cols])
+    comparison = scores.reindex(columns=["date", *BENCHMARKS, *comparison_cols])
+    return individual, comparison
+
+
+def build_xirr_scores(dates: list[str] | None = None) -> pd.DataFrame:
+    return build_xirr_tables(dates)[0]
 
 
 def write_xirr_scores() -> Path:
+    RANKS_DIR.mkdir(parents=True, exist_ok=True)
+    individual, comparison = build_xirr_tables()
     output = RANKS_DIR / "xirr.csv"
-    output.parent.mkdir(parents=True, exist_ok=True)
-    build_xirr_scores().to_csv(output, index=False, float_format="%.2f")
+    comparison_output = RANKS_DIR / "xirr_comparison.csv"
+    individual.to_csv(output, index=False, float_format="%.2f")
+    comparison.to_csv(comparison_output, index=False, float_format="%.2f")
     return output
 
 
