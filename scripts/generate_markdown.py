@@ -48,6 +48,15 @@ if os.path.exists(xirr_path):
             bench = fmt_xirr(latest_xirr.get(bench_col))
             index_content += f"| **{cat}** | {strat} | {r3y} | {raum} | {bench} | {bench_label} |\n"
         index_content += "\n"
+        index_content += (
+            "> **How to read this table:** Each column simulates a weekly ₹1,000 SIP across all screener runs, "
+            "split equally across the top 4 funds each week. **Composite Strategy** uses the 4-model ensemble rank; "
+            "**Rank 3Y** picks the top 4 by trailing 3-year CAGR (`avg_data_days >= 1000`, pure `Mid Cap Fund` for Mid Cap); "
+            "**Rank AUM** picks the top 4 largest funds by AUM under the same filter; **Benchmark** invests ₹1,000/week in the index "
+            "(for Multi Asset, a `20% Gold + 10% Debt (7% p.a.) + 40% NIFTY 500 + 30% NIFTY 50` blend). "
+            "See [xirr.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr.csv) for per-model breakdowns and "
+            "[xirr_comparison.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr_comparison.csv) for the full weekly history.\n\n"
+        )
 
 
 index_content += f"---\n\n## Top 10 Funds by Category\n\n*Last updated: {date_str}*\n\n"
