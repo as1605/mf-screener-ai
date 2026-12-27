@@ -576,7 +576,7 @@ class SectorSpec:
 
 
 def _is_mid(sub: str) -> bool:
-    return "Mid" in (sub or "") and "Cap" in (sub or "")
+    return "Mid" in (sub or "") and "Cap" in (sub or "") and "Large" not in (sub or "")
 
 
 def _is_small(sub: str) -> bool:

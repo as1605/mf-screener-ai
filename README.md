@@ -2,7 +2,7 @@
 
 **An open-source quantitative analysis engine and multi-LLM ranking framework for Indian Mutual Funds (Small Cap, Mid Cap, Total Market, Multi Asset).**
 
-[📊 View Live Ranks (Google Sheet)](https://docs.google.com/spreadsheets/d/1fH5cMXYqR1WQwCO0Xel26b44CbZnCTzgQyINPgdj7QI) | [📖 Methodology](docs/METHODOLOGY.md) | [🚀 Quickstart](docs/SETUP.md)
+[📊 View Live Ranks (Google Sheet)](https://docs.google.com/spreadsheets/d/1fH5cMXYqR1WQwCO0Xel26b44CbZnCTzgQyINPgdj7QI) | [🏆 Rankings](docs/RANKINGS.md) | [📖 Methodology](docs/METHODOLOGY.md) | [🧪 Experiments](docs/EXPERIMENTS.md) | [🚀 Quickstart](docs/SETUP.md)
 
 MF Screener AI evaluates **200+ Indian mutual fund schemes** using historical NAV data from TickerTape. Instead of relying on a single fixed formula, we act as an "LLM Arena": we task **Claude, Gemini, GPT, and Grok** to independently design quantitative scoring strategies. 
 
@@ -14,7 +14,7 @@ Most mutual fund screeners provide basic star ratings based on past CAGR. We bui
 1. Provide transparent, **open-source quantitative screening**.
 2. Give investors actionable insights matching real-world investing scenarios (e.g., heavily weighting **historical SIP XIRR** rather than just point-to-point returns).
 3. Test if diverse AI reasoning models can identify resilient, high-quality funds better than standard static filters.
-4. **Verifiable Performance**: We compute the rolling SIP XIRR for every strategy against standard NIFTY benchmarks to prove the real-world value of the LLM rankings. You can view the [Latest Strategy XIRR in the rankings](docs/RANKINGS.md).
+4. **Verifiable Performance**: We compute the rolling SIP XIRR for every strategy against category benchmarks (including a `20% Gold + 10% Debt + 40% NIFTY 500 + 30% NIFTY 50` blend for Multi Asset), as well as naive `Rank 3Y` (trailing 3-year CAGR) and `Rank AUM` (largest funds) baselines. You can view the [Latest Strategy XIRR in the rankings](docs/RANKINGS.md) and out-of-sample AUM-weighted pairwise accuracy checks in [Experiments](docs/EXPERIMENTS.md).
 
 ## Automated Weekly Execution
 
@@ -22,7 +22,7 @@ The screening pipeline runs reliably fully automated via GitHub Actions every we
 1. **Data Fetching**: Pulls the latest mutual fund metadata and historical NAV data.
 2. **Algorithm Scoring**: Python scripts written by Claude, Gemini, GPT, and Grok analyze the data.
 3. **Compilation**: Scores are combined, normalized, and mapped to a final composite ranking.
-4. **Publishing**: Results are updated in the [Live Google Sheet](https://docs.google.com/spreadsheets/d/1fH5cMXYqR1WQwCO0Xel26b44CbZnCTzgQyINPgdj7QI) and static indexable rankings.
+4. **Publishing**: Results (including per-model `XIRR` breakdowns and `XIRR Comparison` vs. index, `Rank 3Y`, and `Rank AUM`) are updated in the [Live Google Sheet](https://docs.google.com/spreadsheets/d/1fH5cMXYqR1WQwCO0Xel26b44CbZnCTzgQyINPgdj7QI) and static indexable [Rankings](docs/RANKINGS.md).
 
 ## For Developers & Quants: Create Your Own Algorithm
 

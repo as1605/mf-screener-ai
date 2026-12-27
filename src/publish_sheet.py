@@ -286,11 +286,11 @@ def publish_rank_csv(title: str, csv_path: Path) -> None:
     if nrows and ncols:
         format_cell_range(ws, f"A1:{_col_index_to_a1(ncols - 1)}1", cellFormat(textFormat=textFormat(bold=True)))
         set_column_widths(ws, [(_col_index_to_a1(j), 115 if col != "date" else 105) for j, col in enumerate(df.columns)])
-        if title == "XIRR":
+        if title in {"XIRR", "XIRR Comparison"}:
             format_xirr_sheet(ws, df, nrows)
         elif title.startswith("Ranks - "):
             format_rank_sheet(ws, df, nrows)
-        if title == "XIRR":
+        if title in {"XIRR", "XIRR Comparison"}:
             ws.clear_basic_filter()
         else:
             sh.batch_update({"requests": [{"setBasicFilter": {"filter": {
@@ -327,8 +327,9 @@ def format_xirr_sheet(ws, df: pd.DataFrame, nrows: int) -> None:
     fmt_divider = cellFormat(borders=Borders(right=divider))
     ranges = []
     for column in divider_columns:
-        column_letter = _col_index_to_a1(df.columns.get_loc(column))
-        ranges.append((f"{column_letter}1:{column_letter}{nrows}", fmt_divider))
+        if column in df.columns:
+            column_letter = _col_index_to_a1(df.columns.get_loc(column))
+            ranges.append((f"{column_letter}1:{column_letter}{nrows}", fmt_divider))
     
     if ranges:
         format_cell_ranges(ws, ranges)
@@ -350,10 +351,13 @@ def format_rank_sheet(ws, df: pd.DataFrame, nrows: int) -> None:
 
 
 def publish_xirr_and_ranks() -> None:
-    """Publish the XIRR scorecard and one rank-history tab per sector."""
+    """Publish the XIRR scorecards and one rank-history tab per sector."""
     publish_rank_csv("XIRR", RANKS_DIR / "xirr.csv")
+    comparison_csv = RANKS_DIR / "xirr_comparison.csv"
+    if comparison_csv.exists():
+        publish_rank_csv("XIRR Comparison", comparison_csv)
     for csv_path in sorted(RANKS_DIR.glob("*.csv")):
-        if csv_path.name != "xirr.csv":
+        if csv_path.name not in {"xirr.csv", "xirr_comparison.csv"}:
             publish_rank_csv(f"Ranks - {csv_path.stem}", csv_path)
 
 
