@@ -28,8 +28,23 @@ if os.path.exists(xirr_path):
         date_str = latest_xirr['date']
         
         index_content += f"*Latest data as of: {date_str}*\n\n"
-        index_content += "| Category | Composite Strategy XIRR | Rank 3Y XIRR | Rank AUM XIRR | Benchmark XIRR | Benchmark |\n"
-        index_content += "|---|---|---|---|---|---|\n"
+        index_content += (
+            "<table>\n"
+            "  <thead>\n"
+            "    <tr>\n"
+            "      <th rowspan=\"2\">Category</th>\n"
+            "      <th rowspan=\"2\">AI Strategy (XIRR)</th>\n"
+            "      <th colspan=\"3\">Baselines (XIRR)</th>\n"
+            "      <th rowspan=\"2\">Benchmark Index</th>\n"
+            "    </tr>\n"
+            "    <tr>\n"
+            "      <th>Top 3Y Return</th>\n"
+            "      <th>Largest AUM</th>\n"
+            "      <th>Benchmark</th>\n"
+            "    </tr>\n"
+            "  </thead>\n"
+            "  <tbody>\n"
+        )
         
         # Helper to format XIRR safely
         def fmt_xirr(val):
@@ -46,16 +61,28 @@ if os.path.exists(xirr_path):
             r3y = fmt_xirr(latest_xirr.get(f"{cat}_rank_3y"))
             raum = fmt_xirr(latest_xirr.get(f"{cat}_rank_aum"))
             bench = fmt_xirr(latest_xirr.get(bench_col))
-            index_content += f"| **{cat}** | {strat} | {r3y} | {raum} | {bench} | {bench_label} |\n"
-        index_content += "\n"
+            index_content += (
+                f"    <tr>\n"
+                f"      <td><strong>{cat}</strong></td>\n"
+                f"      <td>{strat}</td>\n"
+                f"      <td>{r3y}</td>\n"
+                f"      <td>{raum}</td>\n"
+                f"      <td>{bench}</td>\n"
+                f"      <td>{bench_label}</td>\n"
+                f"    </tr>\n"
+            )
+        index_content += "  </tbody>\n</table>\n\n"
         index_content += (
-            "> **How to read this table:** Each column simulates a weekly ₹1,000 SIP across all screener runs, "
-            "split equally across the top 4 funds each week. **Composite Strategy** uses the 4-model ensemble rank; "
-            "**Rank 3Y** picks the top 4 by trailing 3-year CAGR (`avg_data_days >= 1000`, pure `Mid Cap Fund` for Mid Cap); "
-            "**Rank AUM** picks the top 4 largest funds by AUM under the same filter; **Benchmark** invests ₹1,000/week in the index "
-            "(for Multi Asset, a `20% Gold + 10% Debt (7% p.a.) + 40% NIFTY 500 + 30% NIFTY 50` blend). "
-            "See [xirr.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr.csv) for per-model breakdowns and "
-            "[xirr_comparison.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr_comparison.csv) for the full weekly history.\n\n"
+            "**How to read this table** (each column simulates a ₹1,000/week SIP split equally across the top 4 funds each week). "
+            "Compare **AI Strategy** against whichever baseline matches how you normally invest:\n\n"
+            "- **Benchmark**: If you usually invest in a passive index fund.\n"
+            "- **Largest AUM**: If you usually pick the biggest, most popular funds by AUM.\n"
+            "- **Top 3Y Return**: If you usually sort funds by past 3-year returns and pick the top ones.\n\n"
+            "**Notes:**\n\n"
+            "- *Both fund-picking baselines (`Top 3Y Return` and `Largest AUM`) skip funds with under ~3 years of history for a fair comparison.*\n"
+            "- *Multi Asset has no single standard market index, so its benchmark is an approximation using a mixed equity, gold, and debt blend.*\n"
+            "- *Full weekly history: [xirr.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr.csv) (per AI model) "
+            "and [xirr_comparison.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr_comparison.csv) (vs. baselines).*\n\n"
         )
 
 

@@ -8,13 +8,20 @@ MF Screener AI evaluates **200+ Indian mutual fund schemes** using historical NA
 
 The models evaluate funds across 30+ risk, return, and portfolio metrics—including **Sharpe, Sortino, Alpha, Beta, Max Drawdown, and verifiable SIP XIRR**. The final result is a normalized, composite ranking of funds based on the consensus of all four AI models.
 
+## Where to Start
+
+- **Browse the rankings**: Open the [Live Google Sheet](https://docs.google.com/spreadsheets/d/1fH5cMXYqR1WQwCO0Xel26b44CbZnCTzgQyINPgdj7QI) or [Rankings](docs/RANKINGS.md) for the weekly top funds and live SIP performance.
+- **Understand the scoring**: Read [Methodology](docs/METHODOLOGY.md) to see how the four AI models score and combine funds.
+- **Check if it actually works**: See [Experiments](docs/EXPERIMENTS.md) for tests comparing our rankings against simple rules of thumb.
+- **Build your own strategy**: Follow the [Setup Guide](docs/SETUP.md) to fork the repo and run or customize algorithms.
+
 ## Why this exists
 
 Most mutual fund screeners provide basic star ratings based on past CAGR. We built this to:
 1. Provide transparent, **open-source quantitative screening**.
 2. Give investors actionable insights matching real-world investing scenarios (e.g., heavily weighting **historical SIP XIRR** rather than just point-to-point returns).
 3. Test if diverse AI reasoning models can identify resilient, high-quality funds better than standard static filters.
-4. **Verifiable Performance**: We compute the rolling SIP XIRR for every strategy against category benchmarks (including a `20% Gold + 10% Debt + 40% NIFTY 500 + 30% NIFTY 50` blend for Multi Asset), as well as naive `Rank 3Y` (trailing 3-year CAGR) and `Rank AUM` (largest funds) baselines. You can view the [Latest Strategy XIRR in the rankings](docs/RANKINGS.md) and out-of-sample AUM-weighted pairwise accuracy checks in [Experiments](docs/EXPERIMENTS.md).
+4. **Verifiable Performance**: Most screeners never check if their picks actually worked later. Every week, we track how a real SIP in our AI-picked funds performs against how most investors choose funds: buying an index fund, picking the biggest/most popular funds by AUM, or sorting by top 3-year returns. See the [Latest Rankings & Performance](docs/RANKINGS.md) and [Experiments](docs/EXPERIMENTS.md).
 
 ## Automated Weekly Execution
 
@@ -22,7 +29,7 @@ The screening pipeline runs reliably fully automated via GitHub Actions every we
 1. **Data Fetching**: Pulls the latest mutual fund metadata and historical NAV data.
 2. **Algorithm Scoring**: Python scripts written by Claude, Gemini, GPT, and Grok analyze the data.
 3. **Compilation**: Scores are combined, normalized, and mapped to a final composite ranking.
-4. **Publishing**: Results (including per-model `XIRR` breakdowns and `XIRR Comparison` vs. index, `Rank 3Y`, and `Rank AUM`) are updated in the [Live Google Sheet](https://docs.google.com/spreadsheets/d/1fH5cMXYqR1WQwCO0Xel26b44CbZnCTzgQyINPgdj7QI) and static indexable [Rankings](docs/RANKINGS.md).
+4. **Publishing**: Results—including weekly rankings, per-model SIP returns, and comparisons against index and simple baselines—are published to the [Live Google Sheet](https://docs.google.com/spreadsheets/d/1fH5cMXYqR1WQwCO0Xel26b44CbZnCTzgQyINPgdj7QI) and [Rankings](docs/RANKINGS.md).
 
 ## For Developers & Quants: Create Your Own Algorithm
 
