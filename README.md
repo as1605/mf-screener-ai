@@ -21,7 +21,10 @@ Most mutual fund screeners provide basic star ratings based on past CAGR. We bui
 1. Provide transparent, **open-source quantitative screening**.
 2. Give investors actionable insights matching real-world investing scenarios (e.g., heavily weighting **historical SIP XIRR** rather than just point-to-point returns).
 3. Test if diverse AI reasoning models can identify resilient, high-quality funds better than standard static filters.
-4. **Verifiable Performance**: Most screeners never check if their picks actually worked later. Every week, we track how a real SIP in our AI-picked funds performs against how most investors choose funds: buying an index fund, picking the biggest/most popular funds by AUM, or sorting by top 3-year returns. See the [Latest Rankings & Performance](docs/RANKINGS.md) and [Experiments](docs/EXPERIMENTS.md).
+4. **Verifiable Performance**: Most screeners never check if their picks actually worked later. Every week, we track how a real SIP in our AI-picked funds performs against three everyday ways investors choose funds (see [Latest Rankings & Performance](docs/RANKINGS.md) and [Experiments](docs/EXPERIMENTS.md)):
+   - Buying a passive index fund
+   - Picking the biggest, most popular funds by AUM
+   - Sorting by top past 3-year returns
 
 ## Automated Weekly Execution
 
@@ -29,7 +32,10 @@ The screening pipeline runs reliably fully automated via GitHub Actions every we
 1. **Data Fetching**: Pulls the latest mutual fund metadata and historical NAV data.
 2. **Algorithm Scoring**: Python scripts written by Claude, Gemini, GPT, and Grok analyze the data.
 3. **Compilation**: Scores are combined, normalized, and mapped to a final composite ranking.
-4. **Publishing**: Results—including weekly rankings, per-model SIP returns, and comparisons against index and simple baselines—are published to the [Live Google Sheet](https://docs.google.com/spreadsheets/d/1fH5cMXYqR1WQwCO0Xel26b44CbZnCTzgQyINPgdj7QI) and [Rankings](docs/RANKINGS.md).
+4. **Publishing**: Results are updated in the [Live Google Sheet](https://docs.google.com/spreadsheets/d/1fH5cMXYqR1WQwCO0Xel26b44CbZnCTzgQyINPgdj7QI) and [Rankings](docs/RANKINGS.md), including:
+   - Weekly fund rankings across all categories
+   - Rolling SIP returns for each individual AI model
+   - Strategy performance vs. index and simple baselines
 
 ## For Developers & Quants: Create Your Own Algorithm
 
