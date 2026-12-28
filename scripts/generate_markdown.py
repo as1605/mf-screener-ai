@@ -28,7 +28,7 @@ if os.path.exists(xirr_path):
         date_str = latest_xirr['date']
         
         index_content += f"*Latest data as of: {date_str}*\n\n"
-        index_content += "| Category | Composite Strategy XIRR | Rank 3Y XIRR | Rank AUM XIRR | Benchmark XIRR | Benchmark |\n"
+        index_content += "| Category | AI Strategy XIRR | Top 3Y Return (Baseline) | Largest AUM (Baseline) | Benchmark XIRR | Benchmark |\n"
         index_content += "|---|---|---|---|---|---|\n"
         
         # Helper to format XIRR safely
@@ -49,13 +49,14 @@ if os.path.exists(xirr_path):
             index_content += f"| **{cat}** | {strat} | {r3y} | {raum} | {bench} | {bench_label} |\n"
         index_content += "\n"
         index_content += (
-            "> **How to read this table:** Each column simulates a weekly ₹1,000 SIP across all screener runs, "
-            "split equally across the top 4 funds each week. **Composite Strategy** uses the 4-model ensemble rank; "
-            "**Rank 3Y** picks the top 4 by trailing 3-year CAGR (`avg_data_days >= 1000`, pure `Mid Cap Fund` for Mid Cap); "
-            "**Rank AUM** picks the top 4 largest funds by AUM under the same filter; **Benchmark** invests ₹1,000/week in the index "
-            "(for Multi Asset, a `20% Gold + 10% Debt (7% p.a.) + 40% NIFTY 500 + 30% NIFTY 50` blend). "
-            "See [xirr.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr.csv) for per-model breakdowns and "
-            "[xirr_comparison.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr_comparison.csv) for the full weekly history.\n\n"
+            "**How to read this table** (simulates a ₹1,000/week SIP split equally across the top 4 funds each week):\n\n"
+            "- **AI Strategy XIRR**: Top 4 funds from our combined 4-model AI ranking.\n"
+            "- **Top 3Y Return (Baseline)**: Picking the 4 funds with the highest past 3-year CAGR each week.\n"
+            "- **Largest AUM (Baseline)**: Picking the 4 biggest funds by assets (AUM) each week.\n"
+            "- **Benchmark XIRR**: Investing ₹1,000/week directly into the category index (for Multi Asset, a mixed equity, gold, and debt blend).\n\n"
+            "*Both baselines skip funds with under ~3 years of history for a fair comparison. "
+            "Full weekly history: [xirr.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr.csv) (per AI model) "
+            "and [xirr_comparison.csv](https://github.com/as1605/mf-screener-ai/blob/main/results/ranks/xirr_comparison.csv) (vs. index and baselines).*\n\n"
         )
 
 

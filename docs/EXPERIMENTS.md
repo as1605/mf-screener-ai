@@ -1,38 +1,43 @@
-# Experiments
+# Experiments & Validation
 
-This is for ad-hoc analysis of data
+Alongside the weekly [Rankings](RANKINGS.md), this folder holds scripts that stress-test whether the AI rankings actually hold up in real market conditions—and how they compare against simple rules an everyday investor might use.
 
-## SIF
+## 1. Point-to-Point Returns & Ordering Accuracy
+
+How do you know if a fund ranking is genuinely good? One way is to pick a past start date, look at what each fund actually returned afterward, and check how often the ranking put the better-performing fund ahead of the worse-performing one.
+
+```bash
+python src/experiments/returns.py
+python src/experiments/returns.py --start 2026-09-22 --end 2026-12-25
+python src/experiments/returns.py --from-csv results/experiments/returns_2026-09-22_to_2026-12-25.csv
+```
+
+### What the script does
+1. Computes actual point-to-point returns for mutual funds over `--start` to `--end` and saves the full list to `results/experiments/returns_<start>_to_<end>.csv`.
+2. Matches each fund with the ranking we had *before* `--start` (so there is no hindsight).
+3. Prints a summary table showing **AUM-weighted pairwise accuracy** across all 4 categories (`Mid Cap`, `Small Cap`, `Multi Asset`, `Total Market`) for our combined rank, each individual AI model (`Claude`, `GPT`, `Gemini`, `Grok`), and two simple baselines.
+
+### How to read the accuracy table
+- **Pairwise accuracy (50% = coin flip):** Look at every pair of funds in a category. What percentage of the time did the fund ranked higher *actually* earn a higher return afterward? **50%** means random guessing, **above 50%** means the ranking got the order right more often than not, and **below 50%** means it got it backwards.
+- **Why weighted by AUM:** Not all funds matter equally—some manage ₹30,000+ Cr while others are tiny ₹50 Cr funds. Weighting pairs by fund size (AUM) measures accuracy where most investor money actually sits.
+- **What `rank_3y` and `rank_aum` mean:** These are two simple rules to beat:
+  - `rank_3y` = *"Just rank funds by their past 3-year return."*
+  - `rank_aum` = *"Just rank funds by size (biggest AUM first)."*
+  If an AI model scores above **50%** *and* beats both `rank_3y` and `rank_aum`, it is adding real signal beyond basic filters.
+- **Why young/unranked funds are excluded:** To make a fair apples-to-apples comparison across all 4 AI models, the summary table skips funds with under ~3 years of NAV history (`avg_data_days < 1000`) or funds not scored by all 4 models.
+- **Keep the horizon in mind:** Our AI models are built to optimize a **2-year SIP + hold** journey, whereas these CSVs test shorter lump-sum windows (a few weeks to a few months). Short-term market rotations can temporarily invert rankings even for good long-term funds.
+
+---
+
+## 2. SIF (Specialized Investment Funds / Long-Short) Tracker
+
+Tracks NAV history, 3-month returns, and 6-month returns for Long-Short / SIF funds (automated monthly via GitHub Actions).
 
 ```bash
 python src/experiments/sif.py
 ```
 
-This populates the results:
-
+Outputs:
 - [NAV](../results/experiments/sif_nav.csv)
 - [3 Month Returns](../results/experiments/sif_3m.csv)
 - [6 Month Returns](../results/experiments/sif_6m.csv)
-
-## Point-to-Point Returns
-
-```bash
-python src/experiments/returns.py
-python src/experiments/returns.py --start 2026-10-23 --end 2026-11-06
-python src/experiments/returns.py --start 2026-09-22 --end 2026-12-25 --from-csv results/experiments/returns_2026-09-22_to_2026-12-25.csv
-```
-
-Computes point-to-point returns for mutual funds sorted descending by performance over a specified period. Parallelized with 16 workers using `ThreadPoolExecutor`.
-
-- Enriches each fund with metadata: category, sector, AUM.
-- Joins `mf-screener-ai_rank` from the last available weekly ranking on or before `--start` across universes (`Mid Cap`, `Small Cap`, `Multi Asset`, `Total Market`).
-- If `--start` is too far back (prior to available rankings), `mf-screener-ai_rank` remains empty.
-- Automatically saves results to `results/experiments/returns_<start>_to_<end>.csv`.
-- Prints an **AUM-weighted pairwise accuracy** table ($w_{ij} = \text{AUM}_i \times \text{AUM}_j$) across all 4 universes (`Mid Cap`, `Small Cap`, `Multi Asset`, `Total Market`) and 7 columns (`combined`, `rank_3y`, `rank_aum`, `Claude`, `GPT`, `Gemini`, `Grok`) using the git `date/*` snapshot on or before `--start`, filtering to `avg_data_days >= 1000` and excluding funds marked `N/A (not ranked)` by any of the 4 models. Use `--from-csv` to re-evaluate an existing returns CSV without re-fetching charts.
-
-### How to Interpret the Pairwise Accuracy Table
-
-- **50.0% baseline**: Random ordering gives 50% pairwise accuracy. Values above 50% mean higher-ranked funds outperformed lower-ranked funds; values below 50% mean the ranking was inverted over that window.
-- **Why AUM-weighted ($w_{ij} = \text{AUM}_i \times \text{AUM}_j$)**: Equivalent to the probability of correctly ordering two funds sampled proportional to their AUM—putting more weight on where investor capital actually sits rather than tiny tail funds.
-- **Why `rank_3y` and `rank_aum` are included**: `rank_3y` tests whether simply chasing trailing 3-year winners worked; `rank_aum` tests whether simply buying the largest funds worked. A model adds genuine value when it beats **50%** as well as both **`rank_3y`** and **`rank_aum`**.
-- **Horizon caveat**: The underlying algorithms optimize a **24-month hybrid SIP + hold XIRR**, whereas point-to-point sheets measure shorter lump-sum windows (where short-term style/asset rotation can temporarily invert rankings).
